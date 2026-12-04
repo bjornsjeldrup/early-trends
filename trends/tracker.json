@@ -355,19 +355,21 @@
       },
       "stage_at_identification": "Early–mid",
       "status": "watching",
-      "last_reviewed": "2026-11-30",
+      "last_reviewed": "2026-12-04",
       "review_notes": [
         "2026-11-09: retro mainstream filter: launched/shipping Sep 30 2026 (https://us.yotoplay.com/press/en-US/270385-yoto-launches-yoto-player-4th-gen-and-yoto-mini-4th-gen-its-biggest-hardware-upgrade-yet/). Verdict: still early.",
         "2026-11-23: US Google Trends 'yoto mini 4th gen' at 12m max in partial week from 2026-11-22 (100; 90 week of 11-15, 15 week of 10-25) (https://trends.google.com/trends/explore?date=today%2012-m&geo=US&q=yoto%20mini%204th%20gen). Many Amazon 4th Gen bundles plus third-party 4th Gen cases now listed; bundle B0HQF98MJG BSR #28,686 Toys & Games. Reviews: Stuff 2026-10-26, Irish Times 2026-10-24, allsubscriptionboxes 2026-11-12. Verdict: still early, rising (holiday-season effect possible).",
         "2026-11-24: launch-spike check. US Trends 'yoto mini 4th gen' partial week of 2026-11-22 is 100, the 12-month high (last full week 89). Not below half the peak.",
-        "2026-11-30: US Trends 'yoto mini 4th gen' (https://trends.google.com/trends/explore?date=today%2012-m&geo=US&q=yoto%20mini%204th%20gen): week of 2026-11-15 = 39, last full week 2026-11-22 = 63, partial week of 2026-11-29 = 100 and that partial week is the 12-month high. The last complete week is not below half the peak, so launch_spike stays unset. Amazon B0HHN9DT2W (https://www.amazon.com/dp/B0HHN9DT2W): Currently unavailable, 4.6 from 60 ratings, BSR #716 in Toys & Games and #3 in Electronic Early Development Toys, 6K+ bought in past week. Bundle B0HQF98MJG (https://www.amazon.com/dp/B0HQF98MJG): Currently unavailable, BSR #9,753 in Toys & Games (was #28,686 on 2026-11-23). Yoto's own US store still lists the 4th Gen Mini for sale at $98.99, compare $109.99, availableForSale true (https://us.yotoplay.com/players/yoto-mini-4). Target has a product page (https://www.target.com/p/yoto-mini-4th-gen/-/A-1013451956) showing 2.38 stars; price and stock were not in the fetched text. Age 2.0 months from 2026-09-30. Phase stays early. Verdict: still early."
+        "2026-11-30: US Trends 'yoto mini 4th gen' (https://trends.google.com/trends/explore?date=today%2012-m&geo=US&q=yoto%20mini%204th%20gen): week of 2026-11-15 = 39, last full week 2026-11-22 = 63, partial week of 2026-11-29 = 100 and that partial week is the 12-month high. The last complete week is not below half the peak, so launch_spike stays unset. Amazon B0HHN9DT2W (https://www.amazon.com/dp/B0HHN9DT2W): Currently unavailable, 4.6 from 60 ratings, BSR #716 in Toys & Games and #3 in Electronic Early Development Toys, 6K+ bought in past week. Bundle B0HQF98MJG (https://www.amazon.com/dp/B0HQF98MJG): Currently unavailable, BSR #9,753 in Toys & Games (was #28,686 on 2026-11-23). Yoto's own US store still lists the 4th Gen Mini for sale at $98.99, compare $109.99, availableForSale true (https://us.yotoplay.com/players/yoto-mini-4). Target has a product page (https://www.target.com/p/yoto-mini-4th-gen/-/A-1013451956) showing 2.38 stars; price and stock were not in the fetched text. Age 2.0 months from 2026-09-30. Phase stays early. Verdict: still early.",
+        "2026-12-04: launch-spike recheck. US Trends 'yoto mini 4th gen' (https://trends.google.com/trends/explore?date=today%2012-m&geo=US&q=yoto%20mini%204th%20gen): partial week of 2026-11-29 = 100 and is the high; last full week 2026-11-22 = 81. Not below half, so launch_spike stays unset. Age from 2026-09-30 is about 2.1 months, so the phase stays Early. Keyword volume not checked."
       ],
       "first_clear_signal": "2026-09-30",
       "trend_age_months": 2.0,
       "trend_label": "Early",
       "mainstream_filter": "passed",
       "follow_up_3m": "2027-01-28",
-      "follow_up_6m": "2027-04-28"
+      "follow_up_6m": "2027-04-28",
+      "launch_spike_checked": "2026-12-04"
     },
     {
       "id": "brick-phone-blocker",
@@ -669,12 +671,13 @@
       },
       "stage_at_identification": "Early",
       "status": "watching",
-      "last_reviewed": "2026-11-30",
+      "last_reviewed": "2026-12-04",
       "review_notes": [
         "2026-11-10: Trend of the week (week of 2026-11-10). Line launch 2026-08-18, 11 shades, $24, Saie and Sephora (https://wwd.com/beauty-industry-news/color-cosmetics/saie-eyeshadow-launch-helena-christensen-1239095387/, https://substack.com/@saiebeauty/note/c-312120036). Bellini sell-out within hours on 2026-10-15; Saie among the most-searched brands on Sephora that day; TikTok Shop gift-set record not confirmed (https://cosmeticsdaily.com/news/saie-bellini-eyeshadow-sells-out-tiktok/, https://glasswend.com/hannah-chody-bellini-eyeshadow-saie-launch/, https://www.allure.com/story/hannah-chody-saie-collaboration-bellini-interview). Stock churn 2026-10-21 to 2026-10-27, out of stock since 2026-10-27 (https://www.trackalacker.com/products/showcase/saie-supersuede-baked-eyeshadow-bellini/listings/339052/saie-super-suede-baked-eyeshadow-bellini). Trend age from the earlier date, the 2026-08-18 launch, about 2.8 months. Label Early; turns Rising after 2026-11-18 if still growing. Mainstream filter passed: no Aldi, Walmart, Target, or Costco drop found (Kohl's lists the line, outside that test); Amazon parent B0HQ5BJL27 is new in the past month, 6 ratings, Best Sellers Rank about #14,094 in Beauty & Personal Care, not a top-100 long-runner; Bellini was not on that shade menu and UPC 810029484305 had no Amazon page. Coverage read: WWD, Cosmetics Daily, Glasswend, Allure. Google Trends: not checked.",
         "2026-11-23: Phase early -> rising (age). Marketing Brew 2026-11-12: Bellini sold out on Sephora in 12 hours, 7,500+ waitlist, 1,300+ restock sign-ups, 305% sales lift on core shades, Sephora TikTok Shop Live set a unit-sales record (https://www.marketingbrew.com/stories/saie-bellini-tom-ford-dupe-hannah-chody-creator-brand-strategy). Bellini at Saie out of stock again 2026-11-18 after brief restock 2026-11-10 (https://www.trackalacker.com/products/showcase/saie-supersuede-baked-eyeshadow-bellini/listings/339052/saie-super-suede-baked-eyeshadow-bellini). Search cooling: US Trends 'saie bellini' 100 week of 2026-10-11 -> 8 partial week of 11-22; 'saie eyeshadow' 75 week of 11-01 -> 43 partial. Amazon B0HQ5BJL27 (child shown B0HLRJVL32) BSR #19,911 Beauty (was ~#14,094), 17 ratings. Verdict: mixed.",
         "2026-11-24: launch-spike check. US Trends 'saie bellini' peak 100 in the week of 2026-10-11; last full week (2026-11-15) 12; partial week of 2026-11-22 is 14. Generic 'saie eyeshadow' peaked at 100 the same October week; last full week 37; partial 43. Both are below half the launch peak. Flag set. Keyword volume not checked.",
-        "2026-11-30: Age 3.4 months from 2026-08-18; phase stays rising. US Trends 'saie bellini' (https://trends.google.com/trends/explore?date=today%2012-m&geo=US&q=saie%20bellini): peak 100 in the week of 2026-10-11; last full week 2026-11-22 = 13; partial week of 2026-11-29 = 12. 'saie eyeshadow' (https://trends.google.com/trends/explore?date=today%2012-m&geo=US&q=saie%20eyeshadow): peak 100 the same October week; last full week 2026-11-22 = 43; partial week of 2026-11-29 = 36. Both last complete weeks are below half the peak, so launch_spike stays set. Amazon parent B0HQ5BJL27 opened on Affogato B0HLRJVL32 (https://www.amazon.com/dp/B0HQ5BJL27): in stock at $24, sold by Front Row Group, 4.9 from 24 ratings, BSR #19,825 in Beauty & Personal Care and #172 in Eyeshadow, 50+ bought in past month. The shade menu still has 10 shades and no Bellini. Trackalacker (https://www.trackalacker.com/products/showcase/saie-supersuede-baked-eyeshadow-bellini/listings/339052/saie-super-suede-baked-eyeshadow-bellini): in stock 2026-11-28 16:12 UTC, out of stock 16:18 UTC, and the page still says Out of Stock at $24. Resale: not checked. Verdict: mixed."
+        "2026-11-30: Age 3.4 months from 2026-08-18; phase stays rising. US Trends 'saie bellini' (https://trends.google.com/trends/explore?date=today%2012-m&geo=US&q=saie%20bellini): peak 100 in the week of 2026-10-11; last full week 2026-11-22 = 13; partial week of 2026-11-29 = 12. 'saie eyeshadow' (https://trends.google.com/trends/explore?date=today%2012-m&geo=US&q=saie%20eyeshadow): peak 100 the same October week; last full week 2026-11-22 = 43; partial week of 2026-11-29 = 36. Both last complete weeks are below half the peak, so launch_spike stays set. Amazon parent B0HQ5BJL27 opened on Affogato B0HLRJVL32 (https://www.amazon.com/dp/B0HQ5BJL27): in stock at $24, sold by Front Row Group, 4.9 from 24 ratings, BSR #19,825 in Beauty & Personal Care and #172 in Eyeshadow, 50+ bought in past month. The shade menu still has 10 shades and no Bellini. Trackalacker (https://www.trackalacker.com/products/showcase/saie-supersuede-baked-eyeshadow-bellini/listings/339052/saie-super-suede-baked-eyeshadow-bellini): in stock 2026-11-28 16:12 UTC, out of stock 16:18 UTC, and the page still says Out of Stock at $24. Resale: not checked. Verdict: mixed.",
+        "2026-12-04: launch-spike recheck. US Trends 'saie bellini' (https://trends.google.com/trends/explore?date=today%2012-m&geo=US&q=saie%20bellini): peak 100 still the week of 2026-10-11; last full week 2026-11-22 = 13; partial week of 2026-11-29 = 11. Still below half the peak, so launch_spike stays set. 'saie eyeshadow' was not re-pulled (Trends HTTP 429). Keyword volume not checked."
       ],
       "first_clear_signal": "2026-08-18",
       "trend_age_months": 3.4,
@@ -683,7 +686,7 @@
       "follow_up_3m": "2027-02-10",
       "follow_up_6m": "2027-05-10",
       "launch_spike": true,
-      "launch_spike_checked": "2026-11-30",
+      "launch_spike_checked": "2026-12-04",
       "launch_spike_values": {
         "saie bellini": {
           "peak_week": "2026-10-11",
@@ -691,7 +694,7 @@
           "last_full_week": "2026-11-22",
           "last_full": 13,
           "partial_week": "2026-11-29",
-          "partial": 12
+          "partial": 11
         },
         "saie eyeshadow": {
           "peak_week": "2026-10-11",
@@ -717,12 +720,13 @@
       },
       "stage_at_identification": "Early",
       "status": "watching",
-      "last_reviewed": "2026-11-30",
+      "last_reviewed": "2026-12-04",
       "review_notes": [
         "2026-11-10: Early pick in tech-gadgets, replacing FiiO DM13. Launch 2026-11-05 (Sony press release). Where to buy is Amazon B0HMJSKKRT.",
         "2026-11-23: Sony said launch stock sold out in 10 hours; restocked as preorder shipping early December; scalpers at about double price (https://9to5google.com/2026/11/20/sony-walkman-mdr-3r-usb-c-headphones-hands-on/). Mainstream reviews WSJ, Business Insider, SoundGuys. US Trends 'sony mdr-3r' 100 week of 11-08 -> 55 -> 51 partial. Amazon B0HMJSKKRT BSR #2,082 Electronics (was #233), 13 ratings, only 7 left. Verdict: still early; launch spike cooling.",
         "2026-11-24: launch-spike check. US Trends 'sony mdr-3r' peak 100 in the week of 2026-11-08; last full week (2026-11-15) 58; partial week of 2026-11-22 is 46 and only three days in. The last complete week is not below half the peak, so launch_spike stays unset.",
-        "2026-11-30: Age 0.8 months from 2026-11-05; phase stays early. US Trends 'sony mdr-3r' (https://trends.google.com/trends/explore?date=today%2012-m&geo=US&q=sony%20mdr-3r): peak 100 in the week of 2026-11-08; last full week 2026-11-22 = 47; partial week of 2026-11-29 = 44. The last complete week is below half the peak, so launch_spike is now set. Amazon silver B0HMJSKKRT (https://www.amazon.com/dp/B0HMJSKKRT): Currently unavailable, 4.3 from 19 ratings, BSR #11,236 in Electronics and #181 in On-Ear Headphones (was #2,082 and 13 ratings on 2026-11-23). Stranger Things B0HMJNSGLN (https://www.amazon.com/dp/B0HMJNSGLN): Currently unavailable, 1 rating. Sony.com silver card (https://electronics.sony.com/audio/headphones/c/all-headphones): $59.99, Add to Cart, estimated delivery Dec 7-8. Stranger Things edition (https://electronics.sony.com/audio/headphones/headband/p/mdr3r-si): Out of Stock at $79.99. eBay: recent sales price $70.55 (https://www.ebay.com/itm/237174636035, 11 sold) and an ask of $75.95 (https://www.ebay.com/itm/820395771077, updated 2026-11-28), against a $59.99 Sony price. Best Buy stock: not checked. Verdict: still early; launch search has cooled and Amazon has no offer, while Sony.com still takes a December order."
+        "2026-11-30: Age 0.8 months from 2026-11-05; phase stays early. US Trends 'sony mdr-3r' (https://trends.google.com/trends/explore?date=today%2012-m&geo=US&q=sony%20mdr-3r): peak 100 in the week of 2026-11-08; last full week 2026-11-22 = 47; partial week of 2026-11-29 = 44. The last complete week is below half the peak, so launch_spike is now set. Amazon silver B0HMJSKKRT (https://www.amazon.com/dp/B0HMJSKKRT): Currently unavailable, 4.3 from 19 ratings, BSR #11,236 in Electronics and #181 in On-Ear Headphones (was #2,082 and 13 ratings on 2026-11-23). Stranger Things B0HMJNSGLN (https://www.amazon.com/dp/B0HMJNSGLN): Currently unavailable, 1 rating. Sony.com silver card (https://electronics.sony.com/audio/headphones/c/all-headphones): $59.99, Add to Cart, estimated delivery Dec 7-8. Stranger Things edition (https://electronics.sony.com/audio/headphones/headband/p/mdr3r-si): Out of Stock at $79.99. eBay: recent sales price $70.55 (https://www.ebay.com/itm/237174636035, 11 sold) and an ask of $75.95 (https://www.ebay.com/itm/820395771077, updated 2026-11-28), against a $59.99 Sony price. Best Buy stock: not checked. Verdict: still early; launch search has cooled and Amazon has no offer, while Sony.com still takes a December order.",
+        "2026-12-04: launch-spike recheck. US Trends 'sony mdr-3r' (https://trends.google.com/trends/explore?date=today%2012-m&geo=US&q=sony%20mdr-3r): peak 100 is the week of 2026-11-01 on this pull; last full week 2026-11-22 = 50; partial week of 2026-11-29 = 33. The last complete week is exactly half the peak, not below it, and the partial week is 33. launch_spike stays set from 2026-11-30. Keyword volume not checked."
       ],
       "first_clear_signal": "2026-11-05",
       "trend_age_months": 0.8,
@@ -755,15 +759,15 @@
         }
       ],
       "launch_spike": true,
-      "launch_spike_checked": "2026-11-30",
+      "launch_spike_checked": "2026-12-04",
       "launch_spike_values": {
         "sony mdr-3r": {
-          "peak_week": "2026-11-08",
+          "peak_week": "2026-11-01",
           "peak": 100,
           "last_full_week": "2026-11-22",
-          "last_full": 47,
+          "last_full": 50,
           "partial_week": "2026-11-29",
-          "partial": 44
+          "partial": 33
         }
       }
     },
@@ -781,20 +785,22 @@
       },
       "stage_at_identification": "Early",
       "status": "watching",
-      "last_reviewed": "2026-11-30",
+      "last_reviewed": "2026-12-04",
       "review_notes": [
         "2026-11-11: Early pick. First signal September 2026; earliest Amazon price history we have is 2026-10-03. Hip2Save 2026-10-07 (https://hip2save.com/deals/squeeze-please-squishy-toys/). TDmonthly 2026-10-22: No. 27 in Toys and No. 2 in Toys New Releases (https://www.toydirectory.com/monthly/article.asp?id=6580). Stormberry 2026-10-22 names it when NeeDoh is sold out (https://stormberry.net/blogs/squishy-news/needoh-sold-out-what-to-get-instead). US search interest for 'squeeze please' at zero until 2026-10-28, climbing since; no index printed. Where to buy B0H1DJM399; single B0H1DDC5B2. Jelly Gems are a different later squish.",
         "2026-11-23: Amazon 3-pack B0H1DJM399 2026-11-23: BSR #51 Toys & Games, #7 Squeeze Toys, 281 ratings, 10K+ bought in past month (single B0H1DNP9PS showed 1K+ on 2026-10-22 per TDmonthly https://www.toydirectory.com/monthly/article.asp?id=6580). US Trends 'squeeze please marshmallow' 12m max week of 2026-11-15. Still Amazon exclusive. Verdict: hit (so far).",
         "2026-11-24: launch-spike check, 13 days after publication. US Trends 'squeeze please' peak 100 in the week of 2026-10-04; last full week (2026-11-15) 57; partial week of 2026-11-22 is 58. Not below half the peak. A one-week blip on 'squeeze please marshmallow' in December 2025 is before this product's first signal and was not used.",
         "2026-11-27: launch-spike check, 16 days after publication. US Trends 'squeeze please' peak 100 in the week of 2026-10-04; last full week (2026-11-15) 55; partial week of 2026-11-22 is 57. The last complete week is not below half the peak, so launch_spike stays unset. The tighter query 'squeeze please marshmallow' is still at its high (last full week 83, partial week 100).",
-        "2026-11-30: Age 2.95 months from 2026-09-01, under 3.0, so phase stays early. US Trends 'squeeze please' (https://trends.google.com/trends/explore?date=today%2012-m&geo=US&q=squeeze%20please): the 12-month high is the partial week of 2026-11-29 at 100; last full week 2026-11-22 = 69; week of 2026-10-11 = 91. The last complete week is not below half the peak, so launch_spike stays unset. The generic query has scattered non-zero weeks back to January 2026. The product query 'squeeze please marshmallow' (https://trends.google.com/trends/explore?date=today%2012-m&geo=US&q=squeeze%20please%20marshmallow) first rises in the week of 2026-10-04 (62); last full week 2026-11-22 = 52; partial week of 2026-11-29 = 100. First signal stays 2026-09. Amazon 3-pack B0H1DJM399 (https://www.amazon.com/dp/B0H1DJM399): in stock, only 17 left, $19.15 (list $24.99), ships from and sold by Amazon.com, 4.6 from 319 ratings, BSR #30 in Toys & Games and #5 in Squeeze Toys, 20K+ bought in past month, 10K+ bought in past week (was #51, 281 ratings, and 10K+ in the past month on 2026-11-23). Resale: not checked. Verdict: hit (so far)."
+        "2026-11-30: Age 2.95 months from 2026-09-01, under 3.0, so phase stays early. US Trends 'squeeze please' (https://trends.google.com/trends/explore?date=today%2012-m&geo=US&q=squeeze%20please): the 12-month high is the partial week of 2026-11-29 at 100; last full week 2026-11-22 = 69; week of 2026-10-11 = 91. The last complete week is not below half the peak, so launch_spike stays unset. The generic query has scattered non-zero weeks back to January 2026. The product query 'squeeze please marshmallow' (https://trends.google.com/trends/explore?date=today%2012-m&geo=US&q=squeeze%20please%20marshmallow) first rises in the week of 2026-10-04 (62); last full week 2026-11-22 = 52; partial week of 2026-11-29 = 100. First signal stays 2026-09. Amazon 3-pack B0H1DJM399 (https://www.amazon.com/dp/B0H1DJM399): in stock, only 17 left, $19.15 (list $24.99), ships from and sold by Amazon.com, 4.6 from 319 ratings, BSR #30 in Toys & Games and #5 in Squeeze Toys, 20K+ bought in past month, 10K+ bought in past week (was #51, 281 ratings, and 10K+ in the past month on 2026-11-23). Resale: not checked. Verdict: hit (so far).",
+        "2026-12-04: launch-spike recheck. US Trends 'squeeze please' (https://trends.google.com/trends/explore?date=today%2012-m&geo=US&q=squeeze%20please): peak 100 week of 2026-10-04; last full week 2026-11-22 = 76; partial week of 2026-11-29 = 96. Not below half the peak, so launch_spike stays unset. Age from 2026-09-01 is now about 3.1 months. The public page still says Early; this run does not change public pages. Keyword volume not checked."
       ],
       "first_clear_signal": "2026-09",
       "trend_age_months": 2.95,
       "trend_label": "Early",
       "mainstream_filter": "passed",
       "follow_up_3m": "2027-02-11",
-      "follow_up_6m": "2027-05-11"
+      "follow_up_6m": "2027-05-11",
+      "launch_spike_checked": "2026-12-04"
     },
     {
       "id": "emotional-support-pals-nfl",
@@ -810,20 +816,22 @@
       },
       "stage_at_identification": "Early",
       "status": "watching",
-      "last_reviewed": "2026-11-30",
+      "last_reviewed": "2026-12-04",
       "review_notes": [
         "2026-11-11: Early pick for the NFL line only. Parent Emotional Support Pals brand already existed. Preorders began 2026-09-01; press release 2026-09-03 (https://www.prnewswire.com/news-releases/relatable-teams-up-with-the-nfl-to-bring-emotional-support-to-football-fans-302868519.html). Hip2Save 2026-09-15, release scheduled 2026-11-01 (https://hip2save.com/deals/emotional-support-pals-nfl/). Toy Book launch (https://toybook.com/emotional-support-nfl-footballs-launch/). 12 teams. Where to buy B0H4HPNBVH. Trend age about 2.3 months from 2026-09-01 to 2026-11-11.",
         "2026-11-23: Amazon B0H4HPNBVH (Bills) 2026-11-23: BSR #175 Toys & Games, #2 Plush Figure Toys, 262 ratings, 3K+ bought in past month; still Amazon exclusive. US Trends 'emotional support pals nfl' first non-zero week of 2026-11-08. Verdict: still early, strong Amazon traction.",
         "2026-11-24: launch-spike check, 13 days after publication. US Trends 'emotional support pals nfl' has one full week of data, the week of 2026-11-15 at 100. The partial week of 2026-11-22 reads 0 on a series that thin; not treated as a completed drop below half the peak.",
         "2026-11-27: launch-spike check, 16 days after publication. US Trends 'emotional support pals nfl' still has one full week of data, the week of 2026-11-15 at 100. The partial week of 2026-11-22 reads 0 on a series that thin; not treated as a completed drop below half the peak. launch_spike stays unset.",
-        "2026-11-30: Age 2.95 months from 2026-09-01, under 3.0, so phase stays early. US Trends 'emotional support pals nfl' (https://trends.google.com/trends/explore?date=today%2012-m&geo=US&q=emotional%20support%20pals%20nfl): peak 100 in the week of 2026-11-15; last full week 2026-11-22 = 92; partial week of 2026-11-29 reads 0 on a two-week series and is not treated as a completed drop. launch_spike stays unset. Amazon Bills B0H4HPNBVH (https://www.amazon.com/dp/B0H4HPNBVH): In Stock at $16.99, sold by Amazon.com, title still says Amazon Exclusive, 4.8 from 279 ratings, BSR #155 in Toys & Games and #2 in Plush Figure Toys, 4K+ bought in past month, 1K+ bought in past week (was #175, 262 ratings, and 3K+ on 2026-11-23). Resale: not checked. Verdict: still early, strong Amazon traction."
+        "2026-11-30: Age 2.95 months from 2026-09-01, under 3.0, so phase stays early. US Trends 'emotional support pals nfl' (https://trends.google.com/trends/explore?date=today%2012-m&geo=US&q=emotional%20support%20pals%20nfl): peak 100 in the week of 2026-11-15; last full week 2026-11-22 = 92; partial week of 2026-11-29 reads 0 on a two-week series and is not treated as a completed drop. launch_spike stays unset. Amazon Bills B0H4HPNBVH (https://www.amazon.com/dp/B0H4HPNBVH): In Stock at $16.99, sold by Amazon.com, title still says Amazon Exclusive, 4.8 from 279 ratings, BSR #155 in Toys & Games and #2 in Plush Figure Toys, 4K+ bought in past month, 1K+ bought in past week (was #175, 262 ratings, and 3K+ on 2026-11-23). Resale: not checked. Verdict: still early, strong Amazon traction.",
+        "2026-12-04: launch-spike recheck. US Trends 'emotional support pals nfl' (https://trends.google.com/trends/explore?date=today%2012-m&geo=US&q=emotional%20support%20pals%20nfl): partial week of 2026-11-29 = 100 and is the high; last full week 2026-11-22 = 93. Not below half, so launch_spike stays unset. Age from 2026-09-01 is now about 3.1 months. The public page still says Early; this run does not change public pages. Keyword volume not checked."
       ],
       "first_clear_signal": "2026-09-01",
       "trend_age_months": 2.95,
       "trend_label": "Early",
       "mainstream_filter": "passed",
       "follow_up_3m": "2027-02-11",
-      "follow_up_6m": "2027-05-11"
+      "follow_up_6m": "2027-05-11",
+      "launch_spike_checked": "2026-12-04"
     }
   ],
   "method_version": "2026-11-07 mainstream filter + trend age",
@@ -2602,6 +2610,206 @@
       "reason": "Still sold by Skederm Inc., not by SHURINK HOME or CLASSYS. Stays on the watchlist until 2027-02-17.",
       "outcome_3m": null,
       "outcome_6m": null
+    },
+    {
+      "date": "2026-12-04",
+      "name": "Salish Matter Kind Society mini plush clip blind pack (watchlist recheck)",
+      "category": "toys-collectibles",
+      "signals": "Trends US 12m API 2026-12-04. 'kind society' (https://trends.google.com/trends/explore?date=today%2012-m&geo=US&q=kind%20society): peak 100 is the week of 2025-12-07, before this plush existed; last full week 2026-11-22 = 71; partial week of 2026-11-29 = 90. 'salish plush': last full week 2026-11-22 = 99; partial week = 100 and is the 12-month max, but that week is not complete. 'kind society plush' returned HTTP 429 this pass; last good pull remains 2026-11-30 (last full 77, partial 100). Generic 'blind bag': peak 100 week of 2026-04-12; last full = 50; partial = 49. Generic 'collectible plush': peak 100 the same April week; last full = 15; partial = 15. Wikipedia opensearch: no product article; Salish Matter article exists (https://en.wikipedia.org/wiki/Salish_Matter). Google autocomplete 'kind society dupe' = 0 suggestions; 'salish matter dupe' = 2. Amazon autocomplete for both dupe queries = 0. TikTok hashtag views: not found; @salish is about 8.8M-9.4M followers (https://www.tiktok.com/@salish, https://tokgauge.com/@salish), which is the creator, not a product-hashtag count. Amazon B0HB47XQH1 (https://www.amazon.com/dp/B0HB47XQH1): preorder, releases 2026-12-15, $11.99, ships from and sold by Amazon.com, brand KIND SOCIETY, manufacturer MOOSE TOYS LLC, BSR #4,566 in Toys & Games and #96 in Plush Figure Toys. Toy Book 2026-12-01: on Amazon now, Walmart and Target in January (https://toybook.com/moose-toys-salish-matter-kind-society-launch/). PR Newswire the same day says all major retailers now (https://www.prnewswire.com/news-releases/moose-toys-powers-the-next-wave-of-creator-led-play-with-kind-society-launching-first-with-teen-sensation-and-netflix-star-salish-matter-302953197.html). First release of the line remains 2026-09-21 (https://toywiz.com/salish-kind-society-plush-clip-mystery-pack/). Keyword Planner: not checked.",
+      "decision": "WATCHLIST",
+      "reason": "Official Amazon preorder B0HB47XQH1 now exists, sold by Amazon.com, but the generic blind-bag curve peaked in April and the last full week is 50 against that peak of 100. Walmart and Target are already dated for January. Stays on the watchlist until 2027-03-21 and is not a pick.",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2026-12-04",
+      "name": "Boox Picco (watchlist recheck)",
+      "category": "tech-gadgets",
+      "signals": "Trends US 12m 'boox picco' (API 2026-12-04, https://trends.google.com/trends/explore?date=today%2012-m&geo=US&q=boox%20picco): peak 100 week of 2026-09-06; last full week 2026-11-22 = 73; partial week of 2026-11-29 = 69. 'mini ereader': peak 100 week of 2026-04-12; last full = 25; partial = 28. Wikipedia: the English article Onyx Boox names Picco in the 2026 Tiles line (https://en.wikipedia.org/wiki/Boox). Google 'boox dupe' returned boox dupe, boox palma dupe, and boox palma 2 dupe; 'boox picco dupe' returned a review suggestion, not a retailer list. Amazon autocomplete for 'boox picco dupe' = 0. TikTok: not checked. Amazon B0HKJLY83D (https://www.amazon.com/dp/B0HKJLY83D): in stock, sold by BOOX Global, ships from Amazon, 4.1 from 65 ratings, BSR #2,755 in Electronics and #42 in eBook Readers, 2K+ bought in the past month (was #2,982, 56 ratings, and 1K+ on 2026-11-30). Keyword Planner: not checked.",
+      "decision": "WATCHLIST",
+      "reason": "Last full week is 73 against the September peak of 100, so it is still not a new 12-month high. The Onyx Boox Wikipedia article also names Picco. Stays on the watchlist until 2027-01-24 and cannot be promoted on a trends high alone while that article stands.",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2026-12-04",
+      "name": "Losy Kim PDRN Tinted Lip Ampoule (watchlist recheck)",
+      "category": "beauty-makeup",
+      "signals": "Trends US 12m 'losy kim' (API 2026-12-04, https://trends.google.com/trends/explore?date=today%2012-m&geo=US&q=losy%20kim): peak 100 is the week of 2026-01-04, not the November week recorded on 2026-11-30; last full week 2026-11-22 = 38; partial week of 2026-11-29 = 31. Weeks from 2026-10-11 through 2026-11-15 read 0 on this pull. Wikipedia opensearch: no article. Google and Amazon 'losy kim dupe' = 0. TikTok: not checked. Amazon B0FR9G6H6K (https://www.amazon.com/dp/B0FR9G6H6K): still Currently unavailable, 4.2 from 50 ratings, BSR #425,118 in Beauty & Personal Care and #875 in Lip Stains. Hancosme's Olive Young Japan makeup note for the week of 2026-12-01 still ranks this lip ampoule No. 1 in Japan. Keyword Planner: not checked.",
+      "decision": "WATCHLIST",
+      "reason": "Still not buyable on Amazon US, and this Trends pull puts the 12-month high in January 2026 with the last full week at 38. No second US source. Stays on the watchlist.",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2026-12-04",
+      "name": "SHURINK HOME ZAP PORE SHOT (watchlist recheck)",
+      "category": "beauty-makeup",
+      "signals": "Trends US 12m 'zap pore shot' (API 2026-12-04, https://trends.google.com/trends/explore?date=today%2012-m&geo=US&q=zap%20pore%20shot): last full week 2026-11-22 = 80; partial week of 2026-11-29 = 100 and is not a completed week. 'shurink': peak 100 week of 2026-07-19; last full = 43; partial = 28. Wikipedia opensearch: no product article. Google and Amazon dupe queries = 0. TikTok: not checked. Amazon B0H7JP5SQJ (https://www.amazon.com/dp/B0H7JP5SQJ): in stock, sold by Skederm Inc., ships from Amazon, 4.3 from 27 ratings, BSR #251,904 in Beauty & Personal Care and #484 in Wrinkle & Anti-Aging Devices (was #160,933 on 2026-11-30). Keyword Planner: not checked.",
+      "decision": "WATCHLIST",
+      "reason": "Still sold by Skederm Inc., not by SHURINK HOME or CLASSYS, and the brand query peaked in July. Stays on the watchlist until 2027-02-17.",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2026-12-04",
+      "name": "Whimsy Stick Rugged XL flirt pole",
+      "category": "pet-supplies",
+      "signals": "EIN Presswire 2026-11-04: first Rugged XL run of about 770 sold out, second run of 1,000 on preorder (https://www.dispatch.com/press-release/story/262466/flirt-pole-for-large-dogs-sells-out-whimsy-stick-starts-second-run-of-1000/). Amazon B0F2ZWN5ZS Date First Available reads December 3, 2026, BSR #315,482 in Pet Supplies, 4.1 from 4 ratings (https://www.amazon.com/dp/B0F2ZWN5ZS). The same brand's review page quotes Amazon reviews dated April 2025 (https://whimsystick.com/whimsy-stick-reviews/). A January 2026 r/dogs comment says the owner had one for about a year (https://www.reddit.com/r/dogs/comments/1qhl2k4/what_the_best_flirt_pole_out_there/). LinkedIn company page says the flagship launched in 2023, and the founder's role dates from January 2025 with Amazon and Walmart expansion (https://linkedin.com/company/whimsystickpettoy, https://linkedin.com/in/christopherleemoran). Wikipedia: none. Google 'whimsy stick dupe' did not return product-dupe retailers; Amazon dupe suggestions = 0. Generic 'flirt pole' Trends: HTTP 429 this pass. Keyword Planner: not checked.",
+      "decision": "REJECT",
+      "reason": "The Rugged XL is a larger size of a flirt-pole line already selling by April 2025, with a company claim of a 2023 launch. A new Amazon date of 2026-12-03 does not reset that line, and the line is older than six months.",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2026-12-04",
+      "name": "Pleuvoir limited-edition holiday body sets",
+      "category": "beauty-makeup",
+      "signals": "EIN Presswire 2026-11-26: US holiday sets on Amazon and TikTok Shop; brand calls itself No. 1 fragrance at Olive Young (https://www.einpresswire.com/article/958881738/korean-fragrance-brand-pleuvoir-enters-u-s-market-with-limited-edition-holiday-collection-on-amazon-and-tiktok-shop). Parfumo lists the brand as South Korea since 2020, with Hinoki Leather and Floral Musk in 2023 (https://www.parfumo.com/Perfumes/pleuvoir). Olive Young US already carries the brand (https://us.oliveyoung.com/brands/pleuvoir). Trends US 12m 'pleuvoir': peak 100 week of 2026-02-22; last full week 2026-11-22 = 24; partial = 48. Wikipedia opensearch: no brand article. Google 'pleuvoir dupe' returned unrelated perfume-dupe phrases, not a retailer list of six. Keyword Planner: not checked.",
+      "decision": "REJECT",
+      "reason": "The holiday sets are a seasonal collection of a Korean line dating to 2020, with named scents from 2023. US search interest already peaked in February, and the US write-up is the brand's own release.",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2026-12-04",
+      "name": "Drizzle second-edition board game",
+      "category": "toys-collectibles",
+      "signals": "Toy Book 2026-12-02 and TDmonthly 2026-12-02: second edition reaches Target nationwide on 2026-12-06 and Barnes & Noble in spring 2027; first edition was published when the inventor was 13 and she is now 15 (https://toybook.com/drizzle-target-retail/, https://www.toydirectory.com/monthly/article.asp?id=6791). Asbury Park Press 2026-11-16 covered the Target deal. Amazon B0HKBCT3ND (https://www.amazon.com/dp/B0HKBCT3ND): Currently unavailable, no featured offer, brand Drizzle, BSR #54,483 in Toys & Games. Wikipedia opensearch: no article. Google 'drizzle game dupe' = 0. Keyword Planner: not checked.",
+      "decision": "REJECT",
+      "reason": "The second edition inherits a line first published about two years ago, and Target is putting it in a nationwide holiday program on December 6. The Amazon listing also has no featured offer.",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2026-12-04",
+      "name": "Mielle Daily Glow body care",
+      "category": "beauty-makeup",
+      "signals": "PR Newswire 2026-11-23: seven-piece body line, new on Amazon the week of November 23, broader retail anticipated in early 2027 (https://www.prnewswire.com/news-releases/mielle-launches-first--ever-body-care-collection-formulated-for-melanin-rich-skin-302948508.html). P&G Beauty brand; hair line is about a decade old. Echoes: American Spa 2026-12-01, Madame Noire 2026-11-24. Google 'mielle dupe' includes 'mielle rosemary oil dupe'. Wikipedia opensearch for 'Mielle Daily Glow' returned no article; a brand-article check was rate-limited. Trends for 'mielle': HTTP 429. Keyword Planner: not checked.",
+      "decision": "REJECT",
+      "reason": "This is a new category from Mielle, a P&G hair brand that already has dupe searches. The November coverage repeats the company's release, and wider retail is already planned for early 2027. Not an early indie signal.",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2026-12-04",
+      "name": "Alternative Stereo Lip Potion Caramel Glaze",
+      "category": "beauty-makeup",
+      "signals": "Money Today 2025-10-13: Olive Young exclusive launch on 2025-10-01, sold out in three days (https://www.mt.co.kr/industry/2025/10/13/2025101314164469894). Money Today 2025-10-29: 40,000 units in three weeks. The Lip Potion line includes a Steaming Milk launch note dated 2023-04-27 (https://alternativestereo.com/article/e-v-e-n-t/1/1428/). Amazon B0GGZ88LCK (https://www.amazon.com/dp/B0GGZ88LCK): in stock at $9.74, ships from Amazon, sold by alternativestereo, 4.1 from 54 ratings, BSR #32,467 in Beauty & Personal Care and #296 in Lip Gloss, 200+ bought in the past month. Olive Young Korea still badges a listing NEW. Generic 'lip gloss' Trends: peak 100 week of 2026-04-12; last full week 2026-11-22 = 58; partial = 55. Keyword Planner: not checked.",
+      "decision": "REJECT",
+      "reason": "The caramel glaze launched at Olive Young on 2025-10-01, before the six-month cutoff, and the Lip Potion line goes back to 2023. A current Amazon listing sold by the brand does not reset that date. Generic lip-gloss interest also peaked in April and the last full week is still 58.",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2026-12-04",
+      "name": "Our Place Titanium Always Pan Pro",
+      "category": "kitchen-dining",
+      "signals": "Food & Wine 2026-12-02 lists it among new Amazon kitchen arrivals and calls it a fully clad upgrade of the Always Pan (https://www.foodandwine.com/amazon-new-arrivals-december-2026-12292700). Our Place Wonder Oven is already a mainstream miss on this site. The Always Pan line predates this titanium version by years. Keyword Planner: not checked.",
+      "decision": "REJECT",
+      "reason": "A new material on the Always Pan inherits that pan line. Our Place is already past an early read here.",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2026-12-04",
+      "name": "Ninja Nutri-Plus personal blender",
+      "category": "kitchen-dining",
+      "signals": "Food & Wine 2026-12-02 lists a new Ninja Nutri-Plus personal blender (https://www.foodandwine.com/amazon-new-arrivals-december-2026-12292700). Ninja's blender line is an existing mass line. On 2026-11-27 the generic portable-blender curve was already recorded as peaked in April. Keyword Planner: not checked.",
+      "decision": "REJECT",
+      "reason": "A new personal-blender model from Ninja inherits that line, and the generic portable-blender curve had already peaked.",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2026-12-04",
+      "name": "Ember Mug 3",
+      "category": "kitchen-dining",
+      "signals": "Food & Wine 2026-12-02 describes a newly released Ember smart heated mug in the same Amazon kitchen roundup (https://www.foodandwine.com/amazon-new-arrivals-december-2026-12292700). Ember's heated-mug line has been on sale for years, so a numbered new mug inherits it. Keyword Planner: not checked.",
+      "decision": "REJECT",
+      "reason": "Mug 3 is a later model of the Ember heated mug, not a new line.",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2026-12-04",
+      "name": "Zamioe titanium cutting board set",
+      "category": "kitchen-dining",
+      "signals": "Food & Wine 2026-12-02 lists a Zamioe set of three titanium cutting boards (https://www.foodandwine.com/amazon-new-arrivals-december-2026-12292700). Titanium cutting boards were already rejected as a generic category on 2026-11-10. One magazine roundup is the only new source. Seller was not confirmed as the brand. Keyword Planner: not checked.",
+      "decision": "REJECT",
+      "reason": "This is another titanium-board set in a category already rejected, with no second independent source and no confirmed brand seller.",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2026-12-04",
+      "name": "Pop Mart Hirono Between Places",
+      "category": "toys-collectibles",
+      "signals": "Pop Mart US latest-drops page shows Hirono Between Places plush pendant, mini bag, and scented sachet, plus other December 4 arrivals (PetiTEEN, SKULLPANDA Connecting Now, IVE Fall into Sweetness). The sachet page says online release December 3, 2026 (https://www.popmart.com/us/pop-now/set/1589, https://www.popmart.com/en-US/collection/latest-drops). Hirono is an existing Pop Mart character line. No Pop Mart-sold Amazon US listing was found for this series. SKULLPANDA and other Pop Mart series were already rejected on 2026-11-24 and 2026-11-27. Keyword Planner: not checked.",
+      "decision": "REJECT",
+      "reason": "A new Hirono series inherits a Pop Mart line that is already mainstream here, and the brand was not the Amazon seller.",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2026-12-04",
+      "name": "Olive Young Global bestsellers, 2026-12-03",
+      "category": "beauty-makeup",
+      "signals": "OY Finder global list dated 2026-12-03 is led by Mediheal mask sets, d'Alba White Truffle First Spray Serum Peptide, AESTURA Atobarrier 365 cream, beplain mung-bean cleansing foam, Torriden Dive-In serum, and Anua PDRN serum (https://oy-finder.onpod.ai/best/global). Hancosme's week of 2026-12-01 also has Losy Kim lip ampoule at No. 1 in Japan makeup. These are the same established lines logged on 2026-11-25. Keyword Planner: not checked.",
+      "decision": "REJECT",
+      "reason": "The December Olive Young list is still award sets of established K-beauty lines. None is a new US transfer with the brand selling it on Amazon as an early signal.",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2026-12-04",
+      "name": "Chanmama Douyin beauty rank, 2026-12-03",
+      "category": "beauty-makeup",
+      "signals": "Chanmama creative rank for 2026-12-03 is led by established or mass Douyin beauty: eLL essence oil, Liusmu primer, Mooekiss brow gel, Plant Master acne cream, with brand leaders MAOGEPING, Flower Lure, CHANDO, Guyu, and KANS (https://cy.chanmama.com/open/productRank/8/day/2026-12-03.html, https://www.chanmama.com/open/brandRank/category/meizhuanghufu.html). No matching early US brand-seller listing was found. Keyword Planner: not checked.",
+      "decision": "REJECT",
+      "reason": "The reachable Douyin beauty rank is still mass China brands. None is an early US transfer sold by the brand on Amazon.",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2026-12-04",
+      "name": "Rakuten beauty daily rank, 2026-12-04",
+      "category": "beauty-makeup",
+      "signals": "Rakuten beauty daily rank via rankumo for 2026-12-04: new No. 1 is a mami ROOM scalp-brush set, then a BIOHEAL BOH collagen set, a Dokiko makeup set, and a d'Alba holiday set (https://rankumo.com/rakuten/100939/daily/). These are Japan collabs and established brands. No new US Amazon brand listing was tied to them. Keyword Planner: not checked.",
+      "decision": "REJECT",
+      "reason": "The December 4 Rakuten beauty list is Japan collab sets and established lines, not a US signal with the brand selling on Amazon.",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2026-12-04",
+      "name": "Bernie's Best Mighty Multis",
+      "category": "pet-supplies",
+      "signals": "Brand press release 2026-12-01: 44-in-1 dog multivitamin soft chews, on Bernies.com and Amazon from $32.99, framed as an expansion of an existing supplement line (https://www.bernies.com/news/press-releases/bernies-best-launches-mighty-multis-a-purposefully-formulated-daily-multivitamin-designed-to-help-dogs-thrive/). No second independent write-up or accelerating US search series was found. Wikipedia opensearch for Bernie's Best returned nothing. Keyword Planner: not checked.",
+      "decision": "REJECT",
+      "reason": "A new chew from an existing dog-supplement brand, with only the company's own release. No second source is accelerating.",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2026-12-04",
+      "name": "Owala Punch Line and Sweet Talk colorways",
+      "category": "kitchen-dining",
+      "signals": "Food & Wine 2026-12-02 and Sporked 2026-11-16: Amazon-exclusive Punch Line and Sweet Talk colors on existing FreeSip, SmoothSip, and tumbler shapes (https://www.foodandwine.com/amazon-new-arrivals-december-2026-12292700, https://sporked.com/scooped/owala-coca-cola-tumblers-amazon-exclusive-launch/). Owala Coca-Cola tumblers were already rejected on 2026-11-27 as new styles of an existing bottle line. Keyword Planner: not checked.",
+      "decision": "REJECT",
+      "reason": "New December colors of the existing Owala FreeSip line. A colorway inherits the line.",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2026-12-04",
+      "name": "CHARDE Retinalosome Peel-Off Mask",
+      "category": "beauty-makeup",
+      "signals": "Health Chosun 2026-12-01: CHARDE launched a retinal peel-off mask in Korea (https://health.chosun.com/english/site/data/html_dir/2026/12/01/2026120101883.html). No US Amazon brand listing or US search acceleration was found in this pass. Keyword Planner: not checked.",
+      "decision": "REJECT",
+      "reason": "A Korea launch write-up only. No US signal and no brand listing on Amazon US turned up.",
+      "outcome_3m": null,
+      "outcome_6m": null
     }
   ],
   "watchlist": [
@@ -2619,8 +2827,8 @@
       "why_not_pick": "Trends weekly peak on preorder week 2026-09-27 (=100) is above the current value (74/77/81) so the strict 'current = 12m max' gate fails. YouTube uploads are accelerating (17 in last ~4 weeks vs 2 the month before) and it sold out in the US.",
       "recheck": "Promote if Trends sets new 12m max before 2027-01-24 (6-month cutoff)",
       "score_estimate": "~55-65 (gate fails)",
-      "last_rechecked": "2026-11-30",
-      "recheck_note": "2026-11-30: US Trends 'boox picco' (https://trends.google.com/trends/explore?date=today%2012-m&geo=US&q=boox%20picco): 12-month max is still the week of 2026-09-06 at 100. Last full week 2026-11-22 = 73; partial week of 2026-11-29 = 88. 'mini ereader' (https://trends.google.com/trends/explore?date=today%2012-m&geo=US&q=mini%20ereader) peaked the week of 2026-04-12 at 100; last full week = 25; partial = 42. Amazon B0HKJLY83D (https://www.amazon.com/dp/B0HKJLY83D): in stock at $109.99, sold by BOOX Global, 3.9 from 56 ratings, BSR #2,982 in Electronics and #38 in eBook Readers, 1K+ bought in past month. Wikipedia, dupes, TikTok: not checked. Peak gate still fails. Stays on the watchlist until 2027-01-24."
+      "last_rechecked": "2026-12-04",
+      "recheck_note": "2026-12-04: US Trends 'boox picco' (https://trends.google.com/trends/explore?date=today%2012-m&geo=US&q=boox%20picco): 12-month max is still the week of 2026-09-06 at 100. Last full week 2026-11-22 = 73; partial week of 2026-11-29 = 69. 'mini ereader' peaked the week of 2026-04-12 at 100; last full week = 25; partial = 28. Amazon B0HKJLY83D (https://www.amazon.com/dp/B0HKJLY83D): in stock, sold by BOOX Global, 4.1 from 65 ratings, BSR #2,755 in Electronics and #42 in eBook Readers, 2K+ bought in the past month. The English Wikipedia article Onyx Boox now names Picco in the 2026 Tiles line (https://en.wikipedia.org/wiki/Boox). Google 'boox dupe' returned three product suggestions (boox, palma, palma 2), under the six-suggestion cutoff. Peak gate still fails, and the Wikipedia article blocks a promote even if search later sets a new high. Stays on the watchlist until 2027-01-24."
     },
     {
       "name": "Losy Kim PDRN Tinted Lip Ampoule",
@@ -2629,31 +2837,31 @@
       "status": "WATCHLIST",
       "asin": "B0FR9G6H6K",
       "amazon_url": "https://www.amazon.com/dp/B0FR9G6H6K",
-      "sold_by": "Losy Kim listing B0FR9G6H6K - currently unavailable, no featured offer (checked 2026-11-30)",
+      "sold_by": "Losy Kim listing B0FR9G6H6K - currently unavailable, no featured offer (checked 2026-12-04)",
       "first_signal": "2025 KR/US launch (https://losykim.us/blogs/our-story/your-lips-deserve-skincare-too-the-story-of-losy-kim-s-pdrn-tinted-lip-ampoule, 2025-10-27); possible sleeper re-acceleration in US Google Trends from week of 2026-11-01",
       "added": "2026-11-13",
       "why_not_pick": "Not buyable on Amazon US right now, and Google Trends is the only accelerating US source. Trigger for the re-acceleration not documented yet. Wikipedia none, dupes 0/0, Olive Young Global Top Orders #7 (2026-11-01).",
       "recheck": "Promote via the sleeper exception if the brand's Amazon US listing is back in stock AND a second US source accelerates, with all mainstream checks still passing, before ~2027-05-01 (6 months from re-acceleration)",
       "keyword_planner": "not checked",
-      "last_rechecked": "2026-11-30",
-      "recheck_note": "2026-11-30: Amazon B0FR9G6H6K (https://www.amazon.com/dp/B0FR9G6H6K) is still Currently unavailable, 4.2 from 50 ratings, BSR #421,695 in Beauty & Personal Care and #874 in Lip Stains. Brand-shop shades of the PDRN Tinted Lip Ampoule (Port, Satin, Island, Coconut, Bikini, Teddy, Jana) read Sold out (https://losykim.us/search?q=pdrn). US Trends 'losy kim' (https://trends.google.com/trends/explore?date=today%2012-m&geo=US&q=losy%20kim): peak 100 is the week of 2026-11-01; last full week 2026-11-22 = 33; partial week of 2026-11-29 = 0. Wikipedia, dupes, TikTok: not checked. Still not buyable, and no second US source. Stays on the watchlist."
+      "last_rechecked": "2026-12-04",
+      "recheck_note": "2026-12-04: Amazon B0FR9G6H6K (https://www.amazon.com/dp/B0FR9G6H6K) is still Currently unavailable, 4.2 from 50 ratings, BSR #425,118 in Beauty & Personal Care and #875 in Lip Stains. US Trends 'losy kim' (https://trends.google.com/trends/explore?date=today%2012-m&geo=US&q=losy%20kim): this pull's 12-month max is the week of 2026-01-04 at 100, not the November week noted on 2026-11-30. Last full week 2026-11-22 = 38; partial week of 2026-11-29 = 31. Wikipedia: no article. Dupe suggestions: 0. Hancosme still has the lip ampoule at No. 1 in Japan Olive Young makeup for the week of 2026-12-01. Still not buyable, search is not at a new high, and there is no second US source. Stays on the watchlist."
     },
     {
       "name": "Salish Matter Kind Society mini plush clip blind pack",
       "brand": "Kind Society (Salish Matter x License 2 Play)",
       "category": "toys-collectibles",
       "status": "WATCHLIST",
-      "asin": null,
-      "amazon_url": null,
-      "sold_by": "Not on Amazon US (search 2026-11-20 returned GUI GUI slime, not the plush). License 2 Play wholesale says not available for third-party sellers.",
+      "asin": "B0HB47XQH1",
+      "amazon_url": "https://www.amazon.com/dp/B0HB47XQH1",
+      "sold_by": "Amazon.com on official KIND SOCIETY / MOOSE TOYS LLC preorder B0HB47XQH1 (checked 2026-12-04). Releases 2026-12-15.",
       "first_signal": "2026-09-21 release (https://toywiz.com/salish-kind-society-plush-clip-mystery-pack/)",
       "added": "2026-11-17",
-      "age_months": 2.3,
-      "why_not_pick": "Not buyable on Amazon US. Trends 'kind society plush' at 12m max (wk 2026-11-15), 'salish plush' rising since 2026-11-01, Amazon autocomplete shows 10 'kind society salish' queries, dupes 0. Creator Salish Matter has a Wikipedia article; the product does not.",
-      "recheck": "Promote if an official Amazon US listing (brand or License 2 Play) appears before 2027-03-21 and all mainstream checks still pass (watch for big-box exclusives)",
+      "age_months": 2.5,
+      "why_not_pick": "Official Amazon preorder now exists, but generic 'blind bag' peaked in April 2026 and the last full week is 50 against that peak of 100. Walmart and Target launches are announced for January 2027. The unscoped 'kind society' query peaked in December 2025, before this plush.",
+      "recheck": "Do not promote unless the generic category curve is at a new 12-month high, Walmart and Target have not launched their own drop, and every other mainstream check still passes, before 2027-03-21.",
       "keyword_planner": "not checked",
-      "last_rechecked": "2026-11-30",
-      "recheck_note": "2026-11-30: Amazon US search for the 5.5-inch plush clip (https://www.amazon.com/s?k=salish+kind+society+5.5-inch+plush+clip) returned other plush and hair clips, not this pack, and no ASIN was confirmed. ToyWiz is out of stock at $22.99 (https://toywiz.com/salish-kind-society-plush-clip-mystery-pack/). License 2 Play still says not available for third-party sellers (https://license-2-play.com/wholesale-toys/product-detail/license-2-play-inc/salish/wholesale-salish-deluxe-plush-clip-on-blind-pack-in-12pc-counter-display-60019-24/). US Trends 'kind society plush' (https://trends.google.com/trends/explore?date=today%2012-m&geo=US&q=kind%20society%20plush): last full week 2026-11-22 = 77; partial week of 2026-11-29 = 100 and is not a completed week. Wikipedia, dupes, TikTok: not checked. Stays on the watchlist until 2027-03-21."
+      "last_rechecked": "2026-12-04",
+      "recheck_note": "2026-12-04: Amazon B0HB47XQH1 (https://www.amazon.com/dp/B0HB47XQH1) is an official preorder, $11.99, sold by Amazon.com, brand KIND SOCIETY, manufacturer MOOSE TOYS LLC, release 2026-12-15, BSR #4,566 in Toys & Games and #96 in Plush Figure Toys. Toy Book says Walmart and Target follow in January (https://toybook.com/moose-toys-salish-matter-kind-society-launch/). US Trends 'kind society': peak 100 week of 2025-12-07; last full week 2026-11-22 = 71; partial = 90. 'salish plush': last full = 99; partial = 100 (incomplete). 'kind society plush' was HTTP 429; 2026-11-30 pull remains last full 77, partial 100. Generic 'blind bag': peak 100 week of 2026-04-12; last full = 50. 'collectible plush': peak 100 that April week; last full = 15. Wikipedia: no product article. Dupes: 0 and 2. Not promoted."
     },
     {
       "name": "SHURINK HOME ZAP PORE SHOT",
@@ -2662,15 +2870,15 @@
       "status": "WATCHLIST",
       "asin": "B0H7JP5SQJ",
       "amazon_url": "https://www.amazon.com/dp/B0H7JP5SQJ",
-      "sold_by": "Skederm Inc. (checked 2026-11-30), not SHURINK HOME",
+      "sold_by": "Skederm Inc. (checked 2026-12-04), not SHURINK HOME",
       "first_signal": "2026-08-06 preorder (https://economist.co.kr/article/view/ecn202608120037); Kakao launch 2026-08-17; US launch 2026-10-06",
       "added": "2026-11-20",
       "age_months": 3.8,
       "why_not_pick": "Korea and Japan demand is documented (Kakao preorders, Qoo10 Japan beauty-device No. 1 as of 2026-09-04), but the Amazon US offer is sold by Skederm Inc. and US Google Trends has no data for the product or the brand. Wikipedia: no product article; Classys company article only.",
       "recheck": "Promote only if SHURINK HOME or CLASSYS itself is the Amazon US seller, a US signal is accelerating, and every mainstream check still passes, before 2027-02-17",
       "keyword_planner": "not checked",
-      "last_rechecked": "2026-11-30",
-      "recheck_note": "2026-11-30: Amazon B0H7JP5SQJ (https://www.amazon.com/dp/B0H7JP5SQJ) is in stock at $199, sold by Skederm Inc., not SHURINK HOME or CLASSYS, 4.3 from 27 ratings, BSR #160,933 in Beauty & Personal Care and #346 in Wrinkle & Anti-Aging Devices, 400+ viewed in past week. US Trends 'zap pore shot' (https://trends.google.com/trends/explore?date=today%2012-m&geo=US&q=zap%20pore%20shot): one full week, 2026-11-22 = 100; partial week of 2026-11-29 = 0. 'shurink' (https://trends.google.com/trends/explore?date=today%2012-m&geo=US&q=shurink): peak 100 is the week of 2026-03-15; last full week 2026-11-22 = 34; partial = 0. Wikipedia, dupes, TikTok: not checked. Seller rule not met. Stays on the watchlist until 2027-02-17."
+      "last_rechecked": "2026-12-04",
+      "recheck_note": "2026-12-04: Amazon B0H7JP5SQJ (https://www.amazon.com/dp/B0H7JP5SQJ) is in stock, sold by Skederm Inc., not SHURINK HOME or CLASSYS, 4.3 from 27 ratings, BSR #251,904 in Beauty & Personal Care and #484 in Wrinkle & Anti-Aging Devices. US Trends 'zap pore shot': last full week 2026-11-22 = 80; partial week of 2026-11-29 = 100 and is not complete. 'shurink': peak 100 week of 2026-07-19; last full = 43; partial = 28. Wikipedia: no product article. Dupes: 0. Seller rule not met. Stays on the watchlist until 2027-02-17."
     }
   ]
 }
