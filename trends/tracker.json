@@ -780,7 +780,7 @@
       "lifecycle": {
         "first_signal": "2026-09",
         "spotted": "2026-11-11",
-        "phase": "early",
+        "phase": "rising",
         "verdict": "early_pick"
       },
       "stage_at_identification": "Early",
@@ -792,11 +792,12 @@
         "2026-11-24: launch-spike check, 13 days after publication. US Trends 'squeeze please' peak 100 in the week of 2026-10-04; last full week (2026-11-15) 57; partial week of 2026-11-22 is 58. Not below half the peak. A one-week blip on 'squeeze please marshmallow' in December 2025 is before this product's first signal and was not used.",
         "2026-11-27: launch-spike check, 16 days after publication. US Trends 'squeeze please' peak 100 in the week of 2026-10-04; last full week (2026-11-15) 55; partial week of 2026-11-22 is 57. The last complete week is not below half the peak, so launch_spike stays unset. The tighter query 'squeeze please marshmallow' is still at its high (last full week 83, partial week 100).",
         "2026-11-30: Age 2.95 months from 2026-09-01, under 3.0, so phase stays early. US Trends 'squeeze please' (https://trends.google.com/trends/explore?date=today%2012-m&geo=US&q=squeeze%20please): the 12-month high is the partial week of 2026-11-29 at 100; last full week 2026-11-22 = 69; week of 2026-10-11 = 91. The last complete week is not below half the peak, so launch_spike stays unset. The generic query has scattered non-zero weeks back to January 2026. The product query 'squeeze please marshmallow' (https://trends.google.com/trends/explore?date=today%2012-m&geo=US&q=squeeze%20please%20marshmallow) first rises in the week of 2026-10-04 (62); last full week 2026-11-22 = 52; partial week of 2026-11-29 = 100. First signal stays 2026-09. Amazon 3-pack B0H1DJM399 (https://www.amazon.com/dp/B0H1DJM399): in stock, only 17 left, $19.15 (list $24.99), ships from and sold by Amazon.com, 4.6 from 319 ratings, BSR #30 in Toys & Games and #5 in Squeeze Toys, 20K+ bought in past month, 10K+ bought in past week (was #51, 281 ratings, and 10K+ in the past month on 2026-11-23). Resale: not checked. Verdict: hit (so far).",
-        "2026-12-04: launch-spike recheck. US Trends 'squeeze please' (https://trends.google.com/trends/explore?date=today%2012-m&geo=US&q=squeeze%20please): peak 100 week of 2026-10-04; last full week 2026-11-22 = 76; partial week of 2026-11-29 = 96. Not below half the peak, so launch_spike stays unset. Age from 2026-09-01 is now about 3.1 months. The public page still says Early; this run does not change public pages. Keyword volume not checked."
+        "2026-12-04: launch-spike recheck. US Trends 'squeeze please' (https://trends.google.com/trends/explore?date=today%2012-m&geo=US&q=squeeze%20please): peak 100 week of 2026-10-04; last full week 2026-11-22 = 76; partial week of 2026-11-29 = 96. Not below half the peak, so launch_spike stays unset. Age from 2026-09-01 is now about 3.1 months. The public page still says Early; this run does not change public pages. Keyword volume not checked.",
+        "2026-12-04: Public label Early -> Rising. Phase early -> rising. Age about 3.1 months from 2026-09-01."
       ],
       "first_clear_signal": "2026-09",
-      "trend_age_months": 2.95,
-      "trend_label": "Early",
+      "trend_age_months": 3.1,
+      "trend_label": "Rising",
       "mainstream_filter": "passed",
       "follow_up_3m": "2027-02-11",
       "follow_up_6m": "2027-05-11",
@@ -811,7 +812,7 @@
       "lifecycle": {
         "first_signal": "2026-09",
         "spotted": "2026-11-11",
-        "phase": "early",
+        "phase": "rising",
         "verdict": "early_pick"
       },
       "stage_at_identification": "Early",
@@ -823,11 +824,12 @@
         "2026-11-24: launch-spike check, 13 days after publication. US Trends 'emotional support pals nfl' has one full week of data, the week of 2026-11-15 at 100. The partial week of 2026-11-22 reads 0 on a series that thin; not treated as a completed drop below half the peak.",
         "2026-11-27: launch-spike check, 16 days after publication. US Trends 'emotional support pals nfl' still has one full week of data, the week of 2026-11-15 at 100. The partial week of 2026-11-22 reads 0 on a series that thin; not treated as a completed drop below half the peak. launch_spike stays unset.",
         "2026-11-30: Age 2.95 months from 2026-09-01, under 3.0, so phase stays early. US Trends 'emotional support pals nfl' (https://trends.google.com/trends/explore?date=today%2012-m&geo=US&q=emotional%20support%20pals%20nfl): peak 100 in the week of 2026-11-15; last full week 2026-11-22 = 92; partial week of 2026-11-29 reads 0 on a two-week series and is not treated as a completed drop. launch_spike stays unset. Amazon Bills B0H4HPNBVH (https://www.amazon.com/dp/B0H4HPNBVH): In Stock at $16.99, sold by Amazon.com, title still says Amazon Exclusive, 4.8 from 279 ratings, BSR #155 in Toys & Games and #2 in Plush Figure Toys, 4K+ bought in past month, 1K+ bought in past week (was #175, 262 ratings, and 3K+ on 2026-11-23). Resale: not checked. Verdict: still early, strong Amazon traction.",
-        "2026-12-04: launch-spike recheck. US Trends 'emotional support pals nfl' (https://trends.google.com/trends/explore?date=today%2012-m&geo=US&q=emotional%20support%20pals%20nfl): partial week of 2026-11-29 = 100 and is the high; last full week 2026-11-22 = 93. Not below half, so launch_spike stays unset. Age from 2026-09-01 is now about 3.1 months. The public page still says Early; this run does not change public pages. Keyword volume not checked."
+        "2026-12-04: launch-spike recheck. US Trends 'emotional support pals nfl' (https://trends.google.com/trends/explore?date=today%2012-m&geo=US&q=emotional%20support%20pals%20nfl): partial week of 2026-11-29 = 100 and is the high; last full week 2026-11-22 = 93. Not below half, so launch_spike stays unset. Age from 2026-09-01 is now about 3.1 months. The public page still says Early; this run does not change public pages. Keyword volume not checked.",
+        "2026-12-04: Public label Early -> Rising. Phase early -> rising. Age about 3.1 months from 2026-09-01."
       ],
       "first_clear_signal": "2026-09-01",
-      "trend_age_months": 2.95,
-      "trend_label": "Early",
+      "trend_age_months": 3.1,
+      "trend_label": "Rising",
       "mainstream_filter": "passed",
       "follow_up_3m": "2027-02-11",
       "follow_up_6m": "2027-05-11",
