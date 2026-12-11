@@ -793,7 +793,8 @@
         "2026-11-27: launch-spike check, 16 days after publication. US Trends 'squeeze please' peak 100 in the week of 2026-10-04; last full week (2026-11-15) 55; partial week of 2026-11-22 is 57. The last complete week is not below half the peak, so launch_spike stays unset. The tighter query 'squeeze please marshmallow' is still at its high (last full week 83, partial week 100).",
         "2026-11-30: Age 2.95 months from 2026-09-01, under 3.0, so phase stays early. US Trends 'squeeze please' (https://trends.google.com/trends/explore?date=today%2012-m&geo=US&q=squeeze%20please): the 12-month high is the partial week of 2026-11-29 at 100; last full week 2026-11-22 = 69; week of 2026-10-11 = 91. The last complete week is not below half the peak, so launch_spike stays unset. The generic query has scattered non-zero weeks back to January 2026. The product query 'squeeze please marshmallow' (https://trends.google.com/trends/explore?date=today%2012-m&geo=US&q=squeeze%20please%20marshmallow) first rises in the week of 2026-10-04 (62); last full week 2026-11-22 = 52; partial week of 2026-11-29 = 100. First signal stays 2026-09. Amazon 3-pack B0H1DJM399 (https://www.amazon.com/dp/B0H1DJM399): in stock, only 17 left, $19.15 (list $24.99), ships from and sold by Amazon.com, 4.6 from 319 ratings, BSR #30 in Toys & Games and #5 in Squeeze Toys, 20K+ bought in past month, 10K+ bought in past week (was #51, 281 ratings, and 10K+ in the past month on 2026-11-23). Resale: not checked. Verdict: hit (so far).",
         "2026-12-04: launch-spike recheck. US Trends 'squeeze please' (https://trends.google.com/trends/explore?date=today%2012-m&geo=US&q=squeeze%20please): peak 100 week of 2026-10-04; last full week 2026-11-22 = 76; partial week of 2026-11-29 = 96. Not below half the peak, so launch_spike stays unset. Age from 2026-09-01 is now about 3.1 months. The public page still says Early; this run does not change public pages. Keyword volume not checked.",
-        "2026-12-04: Public label Early -> Rising. Phase early -> rising. Age about 3.1 months from 2026-09-01."
+        "2026-12-04: Public label Early -> Rising. Phase early -> rising. Age about 3.1 months from 2026-09-01.",
+        "2026-12-11: launch-spike recheck. US Trends 'squeeze please' (https://trends.google.com/trends/explore?date=today%2012-m&geo=US&q=squeeze%20please): this pull's 12-month max is the week of 2026-11-29 at 100; partial week of 2026-12-06 = 86. Not below half, so launch_spike stays unset."
       ],
       "first_clear_signal": "2026-09",
       "trend_age_months": 3.1,
@@ -801,7 +802,7 @@
       "mainstream_filter": "passed",
       "follow_up_3m": "2027-02-11",
       "follow_up_6m": "2027-05-11",
-      "launch_spike_checked": "2026-12-04"
+      "launch_spike_checked": "2026-12-11"
     },
     {
       "id": "emotional-support-pals-nfl",
@@ -825,7 +826,8 @@
         "2026-11-27: launch-spike check, 16 days after publication. US Trends 'emotional support pals nfl' still has one full week of data, the week of 2026-11-15 at 100. The partial week of 2026-11-22 reads 0 on a series that thin; not treated as a completed drop below half the peak. launch_spike stays unset.",
         "2026-11-30: Age 2.95 months from 2026-09-01, under 3.0, so phase stays early. US Trends 'emotional support pals nfl' (https://trends.google.com/trends/explore?date=today%2012-m&geo=US&q=emotional%20support%20pals%20nfl): peak 100 in the week of 2026-11-15; last full week 2026-11-22 = 92; partial week of 2026-11-29 reads 0 on a two-week series and is not treated as a completed drop. launch_spike stays unset. Amazon Bills B0H4HPNBVH (https://www.amazon.com/dp/B0H4HPNBVH): In Stock at $16.99, sold by Amazon.com, title still says Amazon Exclusive, 4.8 from 279 ratings, BSR #155 in Toys & Games and #2 in Plush Figure Toys, 4K+ bought in past month, 1K+ bought in past week (was #175, 262 ratings, and 3K+ on 2026-11-23). Resale: not checked. Verdict: still early, strong Amazon traction.",
         "2026-12-04: launch-spike recheck. US Trends 'emotional support pals nfl' (https://trends.google.com/trends/explore?date=today%2012-m&geo=US&q=emotional%20support%20pals%20nfl): partial week of 2026-11-29 = 100 and is the high; last full week 2026-11-22 = 93. Not below half, so launch_spike stays unset. Age from 2026-09-01 is now about 3.1 months. The public page still says Early; this run does not change public pages. Keyword volume not checked.",
-        "2026-12-04: Public label Early -> Rising. Phase early -> rising. Age about 3.1 months from 2026-09-01."
+        "2026-12-04: Public label Early -> Rising. Phase early -> rising. Age about 3.1 months from 2026-09-01.",
+        "2026-12-11: launch-spike recheck. US Trends 'emotional support pals nfl' (https://trends.google.com/trends/explore?date=today%2012-m&geo=US&q=emotional%20support%20pals%20nfl): partial week of 2026-12-06 = 100 is the high; week of 2026-11-29 = 86. Not below half, so launch_spike stays unset."
       ],
       "first_clear_signal": "2026-09-01",
       "trend_age_months": 3.1,
@@ -833,7 +835,7 @@
       "mainstream_filter": "passed",
       "follow_up_3m": "2027-02-11",
       "follow_up_6m": "2027-05-11",
-      "launch_spike_checked": "2026-12-04"
+      "launch_spike_checked": "2026-12-11"
     }
   ],
   "method_version": "2026-11-07 mainstream filter + trend age",
@@ -2812,6 +2814,236 @@
       "reason": "A Korea launch write-up only. No US signal and no brand listing on Amazon US turned up.",
       "outcome_3m": null,
       "outcome_6m": null
+    },
+    {
+      "date": "2026-12-11",
+      "name": "Boox Picco (watchlist recheck)",
+      "category": "tech-gadgets",
+      "signals": "US Trends 'boox picco' (https://trends.google.com/trends/explore?date=today%2012-m&geo=US&q=boox%20picco): 12-month max still the week of 2026-09-27 at 100; weeks of 2026-11-22 = 89, 2026-11-29 = 75; partial week of 2026-12-06 = 72. Amazon B0HKJLY83D (https://www.amazon.com/dp/B0HKJLY83D): 4.0 from 82 ratings, BSR #2,508 in Electronics and #31 in eBook Readers, 2K+ bought in past month (offer/seller not visible from a non-US delivery address). Wikipedia article Onyx Boox still names Picco. Peak gate still fails and the Wikipedia block stands. Stays on the watchlist until 2027-01-24. Keyword Planner: not checked.",
+      "decision": "WATCHLIST",
+      "reason": "Still fails at least one rule; see recheck note.",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2026-12-11",
+      "name": "Losy Kim PDRN Tinted Lip Ampoule (watchlist recheck)",
+      "category": "beauty-makeup",
+      "signals": "Amazon B0FR9G6H6K (https://www.amazon.com/dp/B0FR9G6H6K) still Currently unavailable, 4.2 from 50 ratings, BSR #424,971 in Beauty & Personal Care and #877 in Lip Stains. US Trends 'losy kim' (https://trends.google.com/trends/explore?date=today%2012-m&geo=US&q=losy%20kim): this pull's 12-month max is the week of 2026-11-29 at 100 (week of 2026-11-22 = 38); partial week of 2026-12-06 = 58. Pulls disagree week to week at this low volume. Still not buyable and no second US source. Stays on the watchlist. Keyword Planner: not checked.",
+      "decision": "WATCHLIST",
+      "reason": "Still fails at least one rule; see recheck note.",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2026-12-11",
+      "name": "Salish Matter Kind Society mini plush clip blind pack (watchlist recheck)",
+      "category": "toys-collectibles",
+      "signals": "Amazon B0HB47XQH1 (https://www.amazon.com/dp/B0HB47XQH1): official KIND SOCIETY preorder, releases 2026-12-15, BSR #3,294 in Toys & Games and #72 in Plush Figure Toys. US Trends 'kind society' (https://trends.google.com/trends/explore?date=today%2012-m&geo=US&q=kind%20society): partial week of 2026-12-06 = 100, a new 12-month high above the December 2025 week; week of 2026-11-29 = 81. 'salish plush': peak 100 week of 2026-11-22; then 66; partial 67. Generic 'blind bag' (https://trends.google.com/trends/explore?date=today%2012-m&geo=US&q=blind%20bag): peak 100 week of 2026-04-12; week of 2026-11-29 = 50; partial 60. Walmart and Target launches still announced for January 2027. Wikipedia: Salish Matter (person) article only; no product article. Generic curve still below its April peak, so not promoted. Recheck after the 2026-12-15 release. Keyword Planner: not checked.",
+      "decision": "WATCHLIST",
+      "reason": "Still fails at least one rule; see recheck note.",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2026-12-11",
+      "name": "SHURINK HOME ZAP PORE SHOT (watchlist recheck)",
+      "category": "beauty-makeup",
+      "signals": "Amazon B0H7JP5SQJ (https://www.amazon.com/dp/B0H7JP5SQJ): byline now 'Visit the SHURINK HOME Store', 4.3 from 27 ratings, BSR #260,554 in Beauty & Personal Care; seller not visible from a non-US delivery address. US Trends 'shurink' (https://trends.google.com/trends/explore?date=today%2012-m&geo=US&q=shurink): peak 100 week of 2026-05-03; weeks of 2026-11-22 = 6, 2026-11-29 = 25; partial 17. No accelerating US signal. Stays on the watchlist; verify the Amazon seller from a US address next pass. Keyword Planner: not checked.",
+      "decision": "WATCHLIST",
+      "reason": "Still fails at least one rule; see recheck note.",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2026-12-11",
+      "name": "Kodak SlideTag e-ink photo keychain tracker",
+      "category": "tech-gadgets",
+      "signals": "Launched 2026-11-22 by Reto Production (Kodak licensee) at $34.99 per blind box (https://petapixel.com/2026/11/22/kodak-slidetag-is-a-35-blind-box-e-ink-photo-display-and-airtag-alternative/, https://www.techrepublic.com/article/news-kodak-slidetag-bluetooth-photo-tracker/). Sold out on Amazon US by 2026-12-02, eBay at about 2x list (https://www.digitalcameraworld.com/tech/digital-photo-frames/already-out-of-stock-on-amazon-and-twice-the-price-on-ebay-has-kodaks-newest-trendy-keychain-gone-just-as-viral-as-the-charmera). Amazon B0HLDJS9LV (https://www.amazon.com/dp/B0HLDJS9LV): brand KODAK, 3.8 from 64 ratings, BSR #387 in Electronics and #8 in Item Finders; third-party screen protectors for it already listed (B0HSVB8Y3J). US Trends 'kodak slidetag' (https://trends.google.com/trends/explore?date=today%2012-m&geo=US&q=kodak%20slidetag): peak 100 launch week 2026-11-22; week of 2026-11-29 = 81; partial week of 2026-12-06 = 58. Generic 'photo keychain' (https://trends.google.com/trends/explore?date=today%2012-m&geo=US&q=photo%20keychain): peak 100 week of 2026-05-10; latest weeks 43, 46, partial 45. Coverage in the first three weeks: PetaPixel, Android Authority, TechRepublic, Digital Camera World, Digital Trends, PCMag. Wikipedia: no SlideTag article; sibling 'Kodak Charmera' article exists (https://en.wikipedia.org/wiki/Kodak_Charmera; 394 views Dec 1-10, 899 in Nov). Dupes: 'kodak slidetag dupe' 1 suggestion; 'kodak dupe' 10 suggestions incl. 'kodak charmera dupe'. Keyword Planner: not checked.",
+      "decision": "REJECT",
+      "reason": "Search already peaked in launch week and is falling (58 vs 100), more than three major tech outlets covered it within three weeks, and the Kodak blind-box keychain line already has a Wikipedia article and many dupe searches. Too visible to be an early pick.",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2026-12-11",
+      "name": "Hapiko Stickerbox AI sticker printer",
+      "category": "toys-collectibles",
+      "signals": "USA Today 2026-12-04: sold out twice this fall, perfect tester score (https://www.usatoday.com/story/shopping/trending/tiktok-shop/2026/12/04/stickerbox-is-in-stock-on-tiktok-shop/93088946007/). Launch press release 2025-11-18 (https://www.prnewswire.com/news-releases/hapiko-launches-stickerbox-the-first-ai-powered-creative-tool-for-kids-that-prints-real-stickers-302617831.html). Keyword Planner: not checked.",
+      "decision": "REJECT",
+      "reason": "Launched 2025-11-18, more than six months before today, and already in national media as a top toy.",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2026-12-11",
+      "name": "Odorcide KOE Kennel Odor Eliminator",
+      "category": "pet-supplies",
+      "signals": "Hoodline 2026-12-09: PetSmart national rollout from 2027-01-17; the product went viral on TikTok in 2023; company dates to 1981 (https://hoodline.com/2026/12/smithville-pet-odor-brand-odorcide-lands-petsmart-deal-after-tiktok-chaos/). US Trends 'odorcide' (https://trends.google.com/trends/explore?date=today%2012-m&geo=US&q=odorcide): peak 100 week of 2026-03-29; latest weeks 7, 29, partial 35. 'kennel odor eliminator': peak 100 week of 2026-05-10; latest 22, partial 17. Keyword Planner: not checked.",
+      "decision": "REJECT",
+      "reason": "Viral in 2023 and search peaked in spring 2026. Old line, no fresh re-acceleration to a new high.",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2026-12-11",
+      "name": "Pop-up flying saucer dog ball (generic, many sellers)",
+      "category": "pet-supplies",
+      "signals": "Google Trends rising query under 'dog toy' (1 month, US). US Trends 'flying saucer dog toy' (https://trends.google.com/trends/explore?date=today%2012-m&geo=US&q=flying%20saucer%20dog%20toy): first data week of 2026-11-22 = 46; 2026-11-29 = 100; partial week of 2026-12-06 = 95. 'pop up ball dog toy': 55, 100, partial 65. Amazon top listing B0FZBFK9D5 (https://www.amazon.com/dp/B0FZBFK9D5): brand Gyfimdo, sold by HaiYiDianZi, 2.4 from 190 ratings, 3K+ bought in past month, BSR #3,715 in Pet Supplies. Branded alternative B0HSVJVR2P (Aestheticstory) has 4 ratings. Dozens of Shopify dropship stores (PoppityPaw, Nuvora, Booply) and Walmart marketplace copies. Keyword Planner: not checked.",
+      "decision": "REJECT",
+      "reason": "A no-brand dropship fad with copies everywhere. The best-selling Amazon listing rates 2.4 stars, so there is no single product worth recommending.",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2026-12-11",
+      "name": "Turtle Tumble / Tumble the Turtle dog toy",
+      "category": "pet-supplies",
+      "signals": "Rising query under 'dog toy'. US Trends 'turtle tumble dog toy' (https://trends.google.com/trends/explore?date=today%2012-m&geo=US&q=turtle%20tumble%20dog%20toy): peak 100 week of 2026-11-15; latest 6, 23, partial 27. Many unbranded Amazon (B0HRZCXJ5S, B0HR9NW6L3) and Walmart marketplace copies. Keyword Planner: not checked.",
+      "decision": "REJECT",
+      "reason": "Search already peaked in mid-November and fell below a third of the peak. Generic copies only.",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2026-12-11",
+      "name": "Squirrel Hop light-up dog ball",
+      "category": "pet-supplies",
+      "signals": "Rising query under 'dog toy'. US Trends 'squirrel hop dog toy' (https://trends.google.com/trends/explore?date=today%2012-m&geo=US&q=squirrel%20hop%20dog%20toy): peak 100 week of 2026-11-22; then 69; partial 0. Unbranded Amazon listings (B0HTPN995H, B0HTFNCRXN) and Walmart marketplace copies. Keyword Planner: not checked.",
+      "decision": "REJECT",
+      "reason": "Search peaked in late November and has already collapsed. Generic copies only.",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2026-12-11",
+      "name": "HydroJug Black Friday 2026 Mystery Pack",
+      "category": "kitchen-dining",
+      "signals": "Rising query 'hydrojug blind box' under 'blind box'. Drop 2026-11-26 on the brand site (https://www.thehydrojug.com/pages/black-friday-2026). US Trends 'hydrojug blind box' (https://trends.google.com/trends/explore?date=today%2012-m&geo=US&q=hydrojug%20blind%20box): peak 100 week of 2026-11-22; then 29; partial 20. Keyword Planner: not checked.",
+      "decision": "REJECT",
+      "reason": "A limited Black Friday colorway pack of an established bottle line, sold on the brand site. Search already collapsed after the drop.",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2026-12-11",
+      "name": "Ringo Pro MagSafe water bottle",
+      "category": "sports-outdoors",
+      "signals": "US Trends 'ringo water bottle' (https://trends.google.com/trends/explore?date=today%2012-m&geo=US&q=ringo%20water%20bottle): partial week of 2026-12-06 = 100, week of 2026-11-29 = 93, low single digits to 16 most of the year. 'ringo pro': peak 100 week of 2026-05-10; latest 22, 46, partial 40. Generic 'magsafe water bottle': peak 100 week of 2026-04-12; latest 2, 9, partial 7. Original Ringo bottle reviewed 2024-02-16 (https://the-gadgeteer.com/2024/02/16/ringo-tripod-water-bottle-review-its-perfect/). TIME Best Inventions 2026 special mention 2026-10-15 (https://time.com/collection/best-inventions-special-mentions/2026/ringo-pro/). Amazon RINGO PRO B0FHPS133K. Wikipedia: none. Dupes: 'ringo dupe' includes 'ringo bottle dupe' and 'ringo water bottle dupe' (4 bottle-related of 7). Keyword Planner: not checked.",
+      "decision": "REJECT",
+      "reason": "The line dates to early 2024 and 'ringo pro' already peaked in May. The December high looks like holiday gift buying after a TIME mention, not a documented sleeper re-acceleration, and the generic curve is flat.",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2026-12-11",
+      "name": "Bink water bottle",
+      "category": "kitchen-dining",
+      "signals": "Rising query under 'water bottle'. US Trends 'bink water bottle' (https://trends.google.com/trends/explore?date=today%2012-m&geo=US&q=bink%20water%20bottle): new 12-month high 100 week of 2026-11-29; partial 91; but steady 22-46 search all year. Keyword Planner: not checked.",
+      "decision": "REJECT",
+      "reason": "An established bottle brand with search all year. The holiday high is not a new line or a documented sleeper re-acceleration.",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2026-12-11",
+      "name": "JOJOLEMON pickleball paddles",
+      "category": "sports-outdoors",
+      "signals": "Rising query under 'pickleball paddle'. US Trends 'jojolemon' (https://trends.google.com/trends/explore?date=today%2012-m&geo=US&q=jojolemon): peak 100 week of 2025-12-21; latest 10, 21, partial 6. Keyword Planner: not checked.",
+      "decision": "REJECT",
+      "reason": "Search peaked a year ago. Black Friday deal search, not an early trend.",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2026-12-11",
+      "name": "Witness pickleball paddle",
+      "category": "sports-outdoors",
+      "signals": "Rising query under 'pickleball paddle'. US Trends 'witness pickleball' (https://trends.google.com/trends/explore?date=today%2012-m&geo=US&q=witness%20pickleball): peak 100 week of 2026-03-29; latest 7, 22, partial 25. Keyword Planner: not checked.",
+      "decision": "REJECT",
+      "reason": "Search peaked in March 2026.",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2026-12-11",
+      "name": "Beso lip balm",
+      "category": "beauty-makeup",
+      "signals": "Rising query under 'lip balm'. US Trends 'beso lip balm' (https://trends.google.com/trends/explore?date=today%2012-m&geo=US&q=beso%20lip%20balm): peak 100 week of 2026-11-15; then 78, 27, partial 13. Not identified further. Keyword Planner: not checked.",
+      "decision": "REJECT",
+      "reason": "Search spiked in mid-November and has already fallen to a small fraction of the peak.",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2026-12-11",
+      "name": "Dessa plush",
+      "category": "toys-collectibles",
+      "signals": "Rising query under 'plush'. US Trends 'dessa plush' (https://trends.google.com/trends/explore?date=today%2012-m&geo=US&q=dessa%20plush): peak 100 week of 2026-11-22; then 44; partial 31. Not identified further. Keyword Planner: not checked.",
+      "decision": "REJECT",
+      "reason": "Search peaked in late November and fell below half.",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2026-12-11",
+      "name": "Dumb doggo plush",
+      "category": "toys-collectibles",
+      "signals": "Rising query under 'plush'. US Trends 'dumb doggo plush' (https://trends.google.com/trends/explore?date=today%2012-m&geo=US&q=dumb%20doggo%20plush): peak 100 week of 2026-11-15; then 14, 76, partial 62. Not identified further. Keyword Planner: not checked.",
+      "decision": "REJECT",
+      "reason": "Search is below its mid-November peak. Recheck only if it sets a new high and a branded Amazon listing exists.",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2026-12-11",
+      "name": "Mottle 'board game'",
+      "category": "toys-collectibles",
+      "signals": "Rising query 'mottle board game' under 'board game'. Mottle is a free browser game, not a physical product (https://playmottlegame.org/blog/what-is-mottle-game). Keyword Planner: not checked.",
+      "decision": "REJECT",
+      "reason": "Not a physical product and not on Amazon.",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2026-12-11",
+      "name": "Flic Cue AI voice button (Kickstarter)",
+      "category": "tech-gadgets",
+      "signals": "Kickstarter opened 2026-11-05, goal in four minutes, 700+ backers in a day, campaign to 2026-12-05, ships February 2027 (https://www.shortcutlabs.com/news/flic-cue-reaches-its-kickstarter-goal-in-four-minutes). Keyword Planner: not checked.",
+      "decision": "REJECT",
+      "reason": "Not buyable on Amazon. Ships to backers in 2027.",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2026-12-11",
+      "name": "COOLGEEK P1 cassette player (Kickstarter)",
+      "category": "tech-gadgets",
+      "signals": "Kickstarter launched 2026-11-02, $100K in 24 hours, near $200K (https://pledgeradar.com/insights/coolgeek-p1-retro-cassette-player-hits-100k-in-24-hours-on-kickstarter/). Keyword Planner: not checked.",
+      "decision": "REJECT",
+      "reason": "Not buyable on Amazon yet. Only one source (crowdfunding pace).",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2026-12-11",
+      "name": "Retro Song Bird Game Boy cart music player (Kickstarter)",
+      "category": "tech-gadgets",
+      "signals": "Kickstarter live 2026-11-16, about $40K of a $15K goal by lunchtime (https://www.arcadepunks.com/retro-song-bird-plays-the-music-from-your-game-boy-carts-and-smashes-its-kickstarter/). Keyword Planner: not checked.",
+      "decision": "REJECT",
+      "reason": "Not buyable on Amazon. Only one source.",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2026-12-11",
+      "name": "Amazon Movers & Shakers scan, 2026-12-11",
+      "category": "all",
+      "signals": "Movers & Shakers pages for toys-and-games and 11 other departments returned HTTP 200 but no product grid to the box fetch (empty list data). Not used this run. Keyword Planner: not checked.",
+      "decision": "REJECT",
+      "reason": "Source unavailable this run.",
+      "outcome_3m": null,
+      "outcome_6m": null
     }
   ],
   "watchlist": [
@@ -2829,8 +3061,8 @@
       "why_not_pick": "Trends weekly peak on preorder week 2026-09-27 (=100) is above the current value (74/77/81) so the strict 'current = 12m max' gate fails. YouTube uploads are accelerating (17 in last ~4 weeks vs 2 the month before) and it sold out in the US.",
       "recheck": "Promote if Trends sets new 12m max before 2027-01-24 (6-month cutoff)",
       "score_estimate": "~55-65 (gate fails)",
-      "last_rechecked": "2026-12-04",
-      "recheck_note": "2026-12-04: US Trends 'boox picco' (https://trends.google.com/trends/explore?date=today%2012-m&geo=US&q=boox%20picco): 12-month max is still the week of 2026-09-06 at 100. Last full week 2026-11-22 = 73; partial week of 2026-11-29 = 69. 'mini ereader' peaked the week of 2026-04-12 at 100; last full week = 25; partial = 28. Amazon B0HKJLY83D (https://www.amazon.com/dp/B0HKJLY83D): in stock, sold by BOOX Global, 4.1 from 65 ratings, BSR #2,755 in Electronics and #42 in eBook Readers, 2K+ bought in the past month. The English Wikipedia article Onyx Boox now names Picco in the 2026 Tiles line (https://en.wikipedia.org/wiki/Boox). Google 'boox dupe' returned three product suggestions (boox, palma, palma 2), under the six-suggestion cutoff. Peak gate still fails, and the Wikipedia article blocks a promote even if search later sets a new high. Stays on the watchlist until 2027-01-24."
+      "last_rechecked": "2026-12-11",
+      "recheck_note": "2026-12-11: US Trends 'boox picco' (https://trends.google.com/trends/explore?date=today%2012-m&geo=US&q=boox%20picco): 12-month max still the week of 2026-09-27 at 100; weeks of 2026-11-22 = 89, 2026-11-29 = 75; partial week of 2026-12-06 = 72. Amazon B0HKJLY83D (https://www.amazon.com/dp/B0HKJLY83D): 4.0 from 82 ratings, BSR #2,508 in Electronics and #31 in eBook Readers, 2K+ bought in past month (offer/seller not visible from a non-US delivery address). Wikipedia article Onyx Boox still names Picco. Peak gate still fails and the Wikipedia block stands. Stays on the watchlist until 2027-01-24."
     },
     {
       "name": "Losy Kim PDRN Tinted Lip Ampoule",
@@ -2845,8 +3077,8 @@
       "why_not_pick": "Not buyable on Amazon US right now, and Google Trends is the only accelerating US source. Trigger for the re-acceleration not documented yet. Wikipedia none, dupes 0/0, Olive Young Global Top Orders #7 (2026-11-01).",
       "recheck": "Promote via the sleeper exception if the brand's Amazon US listing is back in stock AND a second US source accelerates, with all mainstream checks still passing, before ~2027-05-01 (6 months from re-acceleration)",
       "keyword_planner": "not checked",
-      "last_rechecked": "2026-12-04",
-      "recheck_note": "2026-12-04: Amazon B0FR9G6H6K (https://www.amazon.com/dp/B0FR9G6H6K) is still Currently unavailable, 4.2 from 50 ratings, BSR #425,118 in Beauty & Personal Care and #875 in Lip Stains. US Trends 'losy kim' (https://trends.google.com/trends/explore?date=today%2012-m&geo=US&q=losy%20kim): this pull's 12-month max is the week of 2026-01-04 at 100, not the November week noted on 2026-11-30. Last full week 2026-11-22 = 38; partial week of 2026-11-29 = 31. Wikipedia: no article. Dupe suggestions: 0. Hancosme still has the lip ampoule at No. 1 in Japan Olive Young makeup for the week of 2026-12-01. Still not buyable, search is not at a new high, and there is no second US source. Stays on the watchlist."
+      "last_rechecked": "2026-12-11",
+      "recheck_note": "2026-12-11: Amazon B0FR9G6H6K (https://www.amazon.com/dp/B0FR9G6H6K) still Currently unavailable, 4.2 from 50 ratings, BSR #424,971 in Beauty & Personal Care and #877 in Lip Stains. US Trends 'losy kim' (https://trends.google.com/trends/explore?date=today%2012-m&geo=US&q=losy%20kim): this pull's 12-month max is the week of 2026-11-29 at 100 (week of 2026-11-22 = 38); partial week of 2026-12-06 = 58. Pulls disagree week to week at this low volume. Still not buyable and no second US source. Stays on the watchlist."
     },
     {
       "name": "Salish Matter Kind Society mini plush clip blind pack",
@@ -2862,8 +3094,8 @@
       "why_not_pick": "Official Amazon preorder now exists, but generic 'blind bag' peaked in April 2026 and the last full week is 50 against that peak of 100. Walmart and Target launches are announced for January 2027. The unscoped 'kind society' query peaked in December 2025, before this plush.",
       "recheck": "Do not promote unless the generic category curve is at a new 12-month high, Walmart and Target have not launched their own drop, and every other mainstream check still passes, before 2027-03-21.",
       "keyword_planner": "not checked",
-      "last_rechecked": "2026-12-04",
-      "recheck_note": "2026-12-04: Amazon B0HB47XQH1 (https://www.amazon.com/dp/B0HB47XQH1) is an official preorder, $11.99, sold by Amazon.com, brand KIND SOCIETY, manufacturer MOOSE TOYS LLC, release 2026-12-15, BSR #4,566 in Toys & Games and #96 in Plush Figure Toys. Toy Book says Walmart and Target follow in January (https://toybook.com/moose-toys-salish-matter-kind-society-launch/). US Trends 'kind society': peak 100 week of 2025-12-07; last full week 2026-11-22 = 71; partial = 90. 'salish plush': last full = 99; partial = 100 (incomplete). 'kind society plush' was HTTP 429; 2026-11-30 pull remains last full 77, partial 100. Generic 'blind bag': peak 100 week of 2026-04-12; last full = 50. 'collectible plush': peak 100 that April week; last full = 15. Wikipedia: no product article. Dupes: 0 and 2. Not promoted."
+      "last_rechecked": "2026-12-11",
+      "recheck_note": "2026-12-11: Amazon B0HB47XQH1 (https://www.amazon.com/dp/B0HB47XQH1): official KIND SOCIETY preorder, releases 2026-12-15, BSR #3,294 in Toys & Games and #72 in Plush Figure Toys. US Trends 'kind society' (https://trends.google.com/trends/explore?date=today%2012-m&geo=US&q=kind%20society): partial week of 2026-12-06 = 100, a new 12-month high above the December 2025 week; week of 2026-11-29 = 81. 'salish plush': peak 100 week of 2026-11-22; then 66; partial 67. Generic 'blind bag' (https://trends.google.com/trends/explore?date=today%2012-m&geo=US&q=blind%20bag): peak 100 week of 2026-04-12; week of 2026-11-29 = 50; partial 60. Walmart and Target launches still announced for January 2027. Wikipedia: Salish Matter (person) article only; no product article. Generic curve still below its April peak, so not promoted. Recheck after the 2026-12-15 release."
     },
     {
       "name": "SHURINK HOME ZAP PORE SHOT",
@@ -2879,8 +3111,8 @@
       "why_not_pick": "Korea and Japan demand is documented (Kakao preorders, Qoo10 Japan beauty-device No. 1 as of 2026-09-04), but the Amazon US offer is sold by Skederm Inc. and US Google Trends has no data for the product or the brand. Wikipedia: no product article; Classys company article only.",
       "recheck": "Promote only if SHURINK HOME or CLASSYS itself is the Amazon US seller, a US signal is accelerating, and every mainstream check still passes, before 2027-02-17",
       "keyword_planner": "not checked",
-      "last_rechecked": "2026-12-04",
-      "recheck_note": "2026-12-04: Amazon B0H7JP5SQJ (https://www.amazon.com/dp/B0H7JP5SQJ) is in stock, sold by Skederm Inc., not SHURINK HOME or CLASSYS, 4.3 from 27 ratings, BSR #251,904 in Beauty & Personal Care and #484 in Wrinkle & Anti-Aging Devices. US Trends 'zap pore shot': last full week 2026-11-22 = 80; partial week of 2026-11-29 = 100 and is not complete. 'shurink': peak 100 week of 2026-07-19; last full = 43; partial = 28. Wikipedia: no product article. Dupes: 0. Seller rule not met. Stays on the watchlist until 2027-02-17."
+      "last_rechecked": "2026-12-11",
+      "recheck_note": "2026-12-11: Amazon B0H7JP5SQJ (https://www.amazon.com/dp/B0H7JP5SQJ): byline now 'Visit the SHURINK HOME Store', 4.3 from 27 ratings, BSR #260,554 in Beauty & Personal Care; seller not visible from a non-US delivery address. US Trends 'shurink' (https://trends.google.com/trends/explore?date=today%2012-m&geo=US&q=shurink): peak 100 week of 2026-05-03; weeks of 2026-11-22 = 6, 2026-11-29 = 25; partial 17. No accelerating US signal. Stays on the watchlist; verify the Amazon seller from a US address next pass."
     }
   ]
 }
