@@ -3044,6 +3044,246 @@
       "reason": "Source unavailable this run.",
       "outcome_3m": null,
       "outcome_6m": null
+    },
+    {
+      "date": "2026-12-18",
+      "name": "Salish Matter Kind Society mini plush clip blind pack",
+      "category": "toys-collectibles",
+      "signals": "Dropped from watchlist. Amazon B0HB47XQH1 (https://www.amazon.com/dp/B0HB47XQH1) BSR fell to #19,165 Toys / #444 Plush Figure Toys (was #3,294 / #72 on 12-11), 1.0 from 1 rating, No featured offers available. Target live (https://www.target.com/p/-/A-1010751477, TCIN 1010751477, 'New at' badge, '54k+ bought in last month'). Moose Toys PR 2026-12-01 says 'available now at all major retailers' (https://www.prnewswire.com/news-releases/moose-toys-powers-the-next-wave-of-creator-led-play-with-kind-society-launching-first-with-teen-sensation-and-netflix-star-salish-matter-302953197.html). US Trends 'kind society' 11-29=100, 12-06=91, partial 12-13=79; 'salish plush' 11-22=100, 12-06=87, partial 12-13=81; generic 'blind bag' peaked 2026-04-12=100 (partial 12-13=55). Wikipedia: person article only. Keyword Planner: not checked.",
+      "decision": "REJECT",
+      "reason": "Big-box retail rollout live at Target (54k+ bought/month) and major retailers; post-release Trends falling; generic curve still below April peak.",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2026-12-18",
+      "name": "POPWTR soda-flavored sparkling water",
+      "category": "food-drink",
+      "signals": "Launched online 2026-12-16 (https://www.bevnet.com/pr/2026/12/16/introducing-popwtr-the-worlds-first-sodaflavored-sparkling-water-built-to-replace-soda); NY retail Jan 2027. No Amazon US listing. US Trends 'popwtr' 11-29=16, 12-06=63, partial 12-13=100; generic 'sparkling water' peaked 2026-04-12=100 (partial 12-13=30); 'soda alternative' peaked 2026-04-05=100 (partial 12-13=26). Wikipedia none; 0 dupes; trade press only (BevNET, FoodBev). Keyword Planner: not checked.",
+      "decision": "WATCHLIST",
+      "reason": "No Amazon US listing yet and only one early signal; added to watchlist.",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2026-12-18",
+      "name": "Comfrt CalmTouch Kids Hoodie",
+      "category": "baby-kids",
+      "signals": "comfrt.com products.json published 2026-12-17 (adult CalmTouch Hoodie 2026-10-09). Not found on Amazon US. ViralCatcher TikTok Shop #2 and #7 on 2026-12-18. US Trends 'comfrt kids hoodie' peaked 11-22=100 (partial 12-13=72); 'fidget hoodie' peaked 11-29=100 (partial 12-13=64). 'comfrt dupe' returns 10 suggestions including Amazon. Keyword Planner: not checked.",
+      "decision": "REJECT",
+      "reason": "Not on Amazon US, Trends already peaked, and 'comfrt dupe' has 10 autocomplete suggestions including Amazon (mainstream sign).",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2026-12-18",
+      "name": "Popcorn Pens / heat-activated puffy pens",
+      "category": "toys-collectibles",
+      "signals": "Generic multi-seller item; Amazon New Releases #8 listing B0HTTLRSKZ is Brand: Generic and Currently unavailable (BSR #503 Toys & Games). US Trends 'popcorn pens' 11-29=100, 12-06=50, partial 12-13=30; 'popcorn pen' 11-29=100 (tied with 2026-04-12), partial 12-13=38. Keyword Planner: not checked.",
+      "decision": "REJECT",
+      "reason": "Generic/unbranded multi-seller product, Currently unavailable, and Trends already peaked and falling.",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2026-12-18",
+      "name": "Scrub Daddy Scrub Baby bottle brush",
+      "category": "baby-kids",
+      "signals": "Launched ~2026-09; sold at Walmart. US Trends 'scrub baby' peaked 2026-04-05/04-12=100 (partial 12-13=8); 'scrub daddy' peaked 2026-04-05=100 (partial 12-13=65). Keyword Planner: not checked.",
+      "decision": "REJECT",
+      "reason": "Big-box retail (Walmart) and Trends peaked in April 2026.",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2026-12-18",
+      "name": "Sourdough Sidekick (King Arthur x FirstBuild/GE)",
+      "category": "kitchen-dining",
+      "signals": "Available nationwide 2026-05-01 (>6 months ago); TIME Best Invention of 2026; Target stores in 2027; not found on Amazon US. US Trends peaked 2026-05-03=100 (partial 12-13=47). Keyword Planner: not checked.",
+      "decision": "REJECT",
+      "reason": "Over 6 months old, not on Amazon US, mainstream press (TIME), and Trends peaked in May 2026.",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2026-12-18",
+      "name": "Magic Jellykins (Spin Master)",
+      "category": "toys-collectibles",
+      "signals": "US retail spring 2026 (>6 months ago); sold at big-box stores. Amazon B0GHCCR78X sold by Amazon.com, 4.5 from 605 ratings, BSR #470 Toys & Games, 30K+ bought. US Trends 11-22=100, 12-06=97, partial 12-13=73. Keyword Planner: not checked.",
+      "decision": "REJECT",
+      "reason": "Over 6 months old, big-box distribution, and Trends already peaked.",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2026-12-18",
+      "name": "Starbox Nook Nooks Series 1 (ZURU)",
+      "category": "toys-collectibles",
+      "signals": "Starbox brand launched ~2026-05-28 (>6 months ago); sold at Walmart; Toy Insider Hot Toy. Amazon B0GD9N7J9F sold by Amazon.com, 4.6 from 941 ratings, BSR #1,571 Toys & Games, 20K+ bought. US Trends 'nook nooks' 12-06=100, partial 12-13=97. Keyword Planner: not checked.",
+      "decision": "REJECT",
+      "reason": "Brand line over 6 months old and sold at Walmart.",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2026-12-18",
+      "name": "ZURU NFL Ballers Series 1",
+      "category": "toys-collectibles",
+      "signals": "Sold at Target since 2026-10-04. US Trends 'nfl ballers' 12-06=100, partial 12-13=70; 'zuru ballers' earlier peaks 2026-03-08=84 and 2026-06-21=83. Keyword Planner: not checked.",
+      "decision": "REJECT",
+      "reason": "Big-box distribution (Target) and earlier ZURU Ballers line peaks.",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2026-12-18",
+      "name": "Stitched by Eli McCann",
+      "category": "books-media",
+      "signals": "Debuted #5 on NYT paperback trade fiction bestseller list (2026-09-17). Amazon B0GFKGXBK5 sold by Amazon.com, 4.1 from 1,204 ratings, BSR #1,016 Books. US Trends peaked May 2026=100. Keyword Planner: not checked.",
+      "decision": "REJECT",
+      "reason": "National bestseller list (NYT) at launch (mainstream) and Trends peaked in May 2026.",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2026-12-18",
+      "name": "May We Feed the King by Rebecca Perry",
+      "category": "books-media",
+      "signals": "UK publication 2026-01-29 (>6 months ago), Booker Prize shortlist, NYT bestseller, has English Wikipedia article. US Trends peaked 2026-09-20=100 (partial 12-13=85). Keyword Planner: not checked.",
+      "decision": "REJECT",
+      "reason": "Over 6 months old, English Wikipedia article exists, national bestseller, and Trends peaked.",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2026-12-18",
+      "name": "Fruit Fly by Josh Silver",
+      "category": "books-media",
+      "signals": "Released 2026-08-04, top-ten Sunday Times bestseller. US Trends peaked 2026-08-09=100 (partial 12-13=51). Keyword Planner: not checked.",
+      "decision": "REJECT",
+      "reason": "National bestseller list and Trends peaked at launch.",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2026-12-18",
+      "name": "Mellow MarshMellow Comforter",
+      "category": "home-decor",
+      "signals": "Amazon B0GQWK2D7L sold by Mellow Sleep, 4.4 from 1,710 ratings, BSR #494 Home & Kitchen. Covered by Good Housekeeping (2026-08-17) and The Strategist (2026-11-13). 'mellow comforter dupe' returns 10 suggestions including Amazon. US Trends 'marshmallow comforter' 11-29=100, partial 12-13=66. Keyword Planner: not checked.",
+      "decision": "REJECT",
+      "reason": "10 dupe autocomplete suggestions including Amazon (mainstream sign) and Trends already peaked.",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2026-12-18",
+      "name": "Craftikit coloring blankets",
+      "category": "home-decor",
+      "signals": "Product line started 2025-12-15 (craftikit.com products.json, >6 months ago). Amazon B0H1M2RSQM 261 ratings, BSR #4,417 Home & Kitchen. US Trends 'coloring blanket' 12-06=100. Keyword Planner: not checked.",
+      "decision": "REJECT",
+      "reason": "Product line over 6 months old.",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2026-12-18",
+      "name": "celimax Vita A Retinal Shot",
+      "category": "beauty-makeup",
+      "signals": "Older Amazon listing (B0DK prefix). US Trends 'celimax retinal shot' peaked 2026-04-05=100 (partial 12-13=17); 'celimax' peaked 2026-04-05=100 (partial 12-13=36). Keyword Planner: not checked.",
+      "decision": "REJECT",
+      "reason": "Older listing and Trends peaked in April 2026.",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2026-12-18",
+      "name": "Blanc Nature cleansing oil",
+      "category": "beauty-makeup",
+      "signals": "#1 on Olive Young Korea (2026-12-17). US Trends peaked 2026-04-05=100 (partial 12-13=17). Keyword Planner: not checked.",
+      "decision": "REJECT",
+      "reason": "US Trends peaked in April 2026; no accelerating US signal.",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2026-12-18",
+      "name": "OOSO iced tea",
+      "category": "food-drink",
+      "signals": "Rebrand of an existing 2025 brand (BevNET 2026-11-23). Not found on Amazon US. US Trends 'ooso' partial 12-13=100 from zero. Keyword Planner: not checked.",
+      "decision": "REJECT",
+      "reason": "Rebrand of 2025 line (>6 months old) and not buyable on Amazon US.",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2026-12-18",
+      "name": "Franklin x Anna Leigh Waters 'The Whip' paddle",
+      "category": "sports-outdoors",
+      "signals": "Launched 2026-12-09. Not found on Amazon US. US Trends 'franklin whip paddle' 11-22=100, 12-06=99, partial 12-13=50. Keyword Planner: not checked.",
+      "decision": "REJECT",
+      "reason": "Not buyable on Amazon US and Trends already peaked.",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2026-12-18",
+      "name": "Interactive pet projector toys",
+      "category": "pet-supplies",
+      "signals": "Generic multi-seller category on Amazon. US Trends 'pet projector toy' 11-29=100, partial 12-13=70. Keyword Planner: not checked.",
+      "decision": "REJECT",
+      "reason": "Generic multi-seller item with no single brand and Trends already peaked.",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2026-12-18",
+      "name": "Book Mug stained-glass cup",
+      "category": "kitchen-dining",
+      "signals": "ViralCatcher TikTok Shop #4. US Trends peaked 2026-02-08=100 (partial 12-13=51). Keyword Planner: not checked.",
+      "decision": "REJECT",
+      "reason": "Trends peaked in February 2026 (old/mainstream).",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2026-12-18",
+      "name": "Flip'ems (John Adams)",
+      "category": "toys-collectibles",
+      "signals": "Already reviewed June 2026; UK/Ireland craze (Smyths exclusives, Ireland shortages). No US Google Trends data for 'flip'ems' or 'flipems'. Keyword Planner: not checked.",
+      "decision": "REJECT",
+      "reason": "Over 6 months old and no US Trends signal.",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2026-12-18",
+      "name": "SUSTEAS rotary cheese grater",
+      "category": "kitchen-dining",
+      "signals": "Top TikTok Shop product (risingtrends 2026-12-15). US Trends 'susteas cheese grater' 2025-12-28=100, 2026-08-02=85, partial 12-13=14; generic 'rotary cheese grater' 11-22=100, partial 12-13=32. Keyword Planner: not checked.",
+      "decision": "REJECT",
+      "reason": "Already mainstream/peaked a year ago; Trends far below peak.",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2026-12-18",
+      "name": "Pet launch scan (Vetreska, Welltayl via petadd.com/launches)",
+      "category": "pet-supplies",
+      "signals": "Launches 2026-12-08 to 2026-12-18. US Trends 'vetreska' peaked 2026-05-03=100 (partial 12-13=10); 'welltayl' single non-zero week 12-06=100. Keyword Planner: not checked.",
+      "decision": "REJECT",
+      "reason": "No accelerating two-source US signal.",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2026-12-18",
+      "name": "Amazon Movers & Shakers scan, 2026-12-18",
+      "category": "all",
+      "signals": "Movers & Shakers pages returned no product grid to the box fetch; Amazon New Releases scanned across 11 departments (mostly existing picks, big brands, or generic items). Olive Young Global bestsellers (2026-12-17) were established brands only; Pop Mart December releases were existing IP (Hirono, MOLLY, SKULLPANDA). Keyword Planner: not checked.",
+      "decision": "REJECT",
+      "reason": "Source unavailable / no qualifying early-signal candidates found.",
+      "outcome_3m": null,
+      "outcome_6m": null
     }
   ],
   "watchlist": [
@@ -3061,8 +3301,8 @@
       "why_not_pick": "Trends weekly peak on preorder week 2026-09-27 (=100) is above the current value (74/77/81) so the strict 'current = 12m max' gate fails. YouTube uploads are accelerating (17 in last ~4 weeks vs 2 the month before) and it sold out in the US.",
       "recheck": "Promote if Trends sets new 12m max before 2027-01-24 (6-month cutoff)",
       "score_estimate": "~55-65 (gate fails)",
-      "last_rechecked": "2026-12-11",
-      "recheck_note": "2026-12-11: US Trends 'boox picco' (https://trends.google.com/trends/explore?date=today%2012-m&geo=US&q=boox%20picco): 12-month max still the week of 2026-09-27 at 100; weeks of 2026-11-22 = 89, 2026-11-29 = 75; partial week of 2026-12-06 = 72. Amazon B0HKJLY83D (https://www.amazon.com/dp/B0HKJLY83D): 4.0 from 82 ratings, BSR #2,508 in Electronics and #31 in eBook Readers, 2K+ bought in past month (offer/seller not visible from a non-US delivery address). Wikipedia article Onyx Boox still names Picco. Peak gate still fails and the Wikipedia block stands. Stays on the watchlist until 2027-01-24."
+      "last_rechecked": "2026-12-18",
+      "recheck_note": "2026-12-18: Amazon B0HKJLY83D (https://www.amazon.com/dp/B0HKJLY83D): 4.2 from 96 ratings (was 82), BSR #1,824 in Electronics and #26 in eBook Readers (was #2,508 / #31), 2K+ bought in past month; seller not visible from non-US address. US Trends 'boox picco': 12m max still week of 2026-09-27 = 100; weeks of 11-22 = 92, 11-29 = 71, 12-06 = 72; partial 12-13 = 94. Generic 'e ink reader' peaked 2026-04-05 = 100 (partial 12-13 = 32). The Verge hands-on 2026-12-13 (https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on). Wikipedia 'Onyx Boox' still names Picco. Peak gate and Wikipedia block still fail. Stays on watchlist until 2027-01-24."
     },
     {
       "name": "Losy Kim PDRN Tinted Lip Ampoule",
@@ -3077,25 +3317,8 @@
       "why_not_pick": "Not buyable on Amazon US right now, and Google Trends is the only accelerating US source. Trigger for the re-acceleration not documented yet. Wikipedia none, dupes 0/0, Olive Young Global Top Orders #7 (2026-11-01).",
       "recheck": "Promote via the sleeper exception if the brand's Amazon US listing is back in stock AND a second US source accelerates, with all mainstream checks still passing, before ~2027-05-01 (6 months from re-acceleration)",
       "keyword_planner": "not checked",
-      "last_rechecked": "2026-12-11",
-      "recheck_note": "2026-12-11: Amazon B0FR9G6H6K (https://www.amazon.com/dp/B0FR9G6H6K) still Currently unavailable, 4.2 from 50 ratings, BSR #424,971 in Beauty & Personal Care and #877 in Lip Stains. US Trends 'losy kim' (https://trends.google.com/trends/explore?date=today%2012-m&geo=US&q=losy%20kim): this pull's 12-month max is the week of 2026-11-29 at 100 (week of 2026-11-22 = 38); partial week of 2026-12-06 = 58. Pulls disagree week to week at this low volume. Still not buyable and no second US source. Stays on the watchlist."
-    },
-    {
-      "name": "Salish Matter Kind Society mini plush clip blind pack",
-      "brand": "Kind Society (Salish Matter x License 2 Play)",
-      "category": "toys-collectibles",
-      "status": "WATCHLIST",
-      "asin": "B0HB47XQH1",
-      "amazon_url": "https://www.amazon.com/dp/B0HB47XQH1",
-      "sold_by": "Amazon.com on official KIND SOCIETY / MOOSE TOYS LLC preorder B0HB47XQH1 (checked 2026-12-04). Releases 2026-12-15.",
-      "first_signal": "2026-09-21 release (https://toywiz.com/salish-kind-society-plush-clip-mystery-pack/)",
-      "added": "2026-11-17",
-      "age_months": 2.5,
-      "why_not_pick": "Official Amazon preorder now exists, but generic 'blind bag' peaked in April 2026 and the last full week is 50 against that peak of 100. Walmart and Target launches are announced for January 2027. The unscoped 'kind society' query peaked in December 2025, before this plush.",
-      "recheck": "Do not promote unless the generic category curve is at a new 12-month high, Walmart and Target have not launched their own drop, and every other mainstream check still passes, before 2027-03-21.",
-      "keyword_planner": "not checked",
-      "last_rechecked": "2026-12-11",
-      "recheck_note": "2026-12-11: Amazon B0HB47XQH1 (https://www.amazon.com/dp/B0HB47XQH1): official KIND SOCIETY preorder, releases 2026-12-15, BSR #3,294 in Toys & Games and #72 in Plush Figure Toys. US Trends 'kind society' (https://trends.google.com/trends/explore?date=today%2012-m&geo=US&q=kind%20society): partial week of 2026-12-06 = 100, a new 12-month high above the December 2025 week; week of 2026-11-29 = 81. 'salish plush': peak 100 week of 2026-11-22; then 66; partial 67. Generic 'blind bag' (https://trends.google.com/trends/explore?date=today%2012-m&geo=US&q=blind%20bag): peak 100 week of 2026-04-12; week of 2026-11-29 = 50; partial 60. Walmart and Target launches still announced for January 2027. Wikipedia: Salish Matter (person) article only; no product article. Generic curve still below its April peak, so not promoted. Recheck after the 2026-12-15 release."
+      "last_rechecked": "2026-12-18",
+      "recheck_note": "2026-12-18: Amazon B0FR9G6H6K (https://www.amazon.com/dp/B0FR9G6H6K) and variant B0FR9K6NLP still Currently unavailable; 4.2 from 51 ratings, BSR #430,718 in Beauty & Personal Care and #904 in Lip Stains. Brand store losykim.us/products.json shows all 7 lip ampoule shades and 3 BB Essence shades unavailable. US Trends 'losy kim': 11-01 = 100, 11-29 = 9, 12-06 = 30, partial 12-13 = 22 (low volume, noisy). Generic 'pdrn lip' and 'lip tint' both peaked 2026-04-12 = 100 (partial 12-13 = 28). Wikipedia none, 0 dupes. Still not buyable and no second US source. Stays on watchlist."
     },
     {
       "name": "SHURINK HOME ZAP PORE SHOT",
@@ -3111,8 +3334,24 @@
       "why_not_pick": "Korea and Japan demand is documented (Kakao preorders, Qoo10 Japan beauty-device No. 1 as of 2026-09-04), but the Amazon US offer is sold by Skederm Inc. and US Google Trends has no data for the product or the brand. Wikipedia: no product article; Classys company article only.",
       "recheck": "Promote only if SHURINK HOME or CLASSYS itself is the Amazon US seller, a US signal is accelerating, and every mainstream check still passes, before 2027-02-17",
       "keyword_planner": "not checked",
-      "last_rechecked": "2026-12-11",
-      "recheck_note": "2026-12-11: Amazon B0H7JP5SQJ (https://www.amazon.com/dp/B0H7JP5SQJ): byline now 'Visit the SHURINK HOME Store', 4.3 from 27 ratings, BSR #260,554 in Beauty & Personal Care; seller not visible from a non-US delivery address. US Trends 'shurink' (https://trends.google.com/trends/explore?date=today%2012-m&geo=US&q=shurink): peak 100 week of 2026-05-03; weeks of 2026-11-22 = 6, 2026-11-29 = 25; partial 17. No accelerating US signal. Stays on the watchlist; verify the Amazon seller from a US address next pass."
+      "last_rechecked": "2026-12-18",
+      "recheck_note": "2026-12-18: Amazon B0H7JP5SQJ (https://www.amazon.com/dp/B0H7JP5SQJ): byline 'Visit the SHURINK HOME Store', 4.3 from 27 ratings, BSR #152,470 in Beauty & Personal Care (was #260,554) and #315 in Wrinkle & Anti-Aging Devices; seller not visible from non-US address. US Trends 'shurink': peak 2026-05-03 = 100; 11-29 = 8, 12-06 = 22, partial 12-13 = 20. Generic 'home facial device' peaked 2026-04-05 = 100 (partial 12-13 = 7). Wikipedia: Classys company article only. Still no accelerating US signal. Stays on watchlist until 2027-02-17."
+    },
+    {
+      "name": "POPWTR soda-flavored sparkling water",
+      "brand": "POPWTR",
+      "category": "food-drink",
+      "status": "WATCHLIST",
+      "asin": null,
+      "amazon_url": null,
+      "sold_by": "No Amazon US listing yet (checked 2026-12-18)",
+      "first_signal": "2026-12-16 online launch (https://www.bevnet.com/pr/2026/12/16/introducing-popwtr-the-worlds-first-sodaflavored-sparkling-water-built-to-replace-soda); NY retail starts Jan 2027",
+      "added": "2026-12-18",
+      "age_months": 0.1,
+      "why_not_pick": "Not buyable on Amazon US yet and no second accelerating US signal beyond launch PR/trade press and early Google Trends ('popwtr' 11-29=16, 12-06=63, partial 12-13=100). Generic 'sparkling water' peaked 2026-04-12=100 (partial 12-13=30) and 'soda alternative' peaked 2026-04-05=100 (partial 12-13=26). Wikipedia none, 0 dupes.",
+      "recheck": "Promote if an official Amazon US listing launches, a second independent US source accelerates, and all mainstream checks pass (including generic curve check), before 2027-06-16.",
+      "keyword_planner": "not checked",
+      "last_rechecked": "2026-12-18"
     }
   ]
 }
