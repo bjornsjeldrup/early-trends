@@ -3284,6 +3284,136 @@
       "reason": "Source unavailable / no qualifying early-signal candidates found.",
       "outcome_3m": null,
       "outcome_6m": null
+    },
+    {
+      "date": "2026-12-25",
+      "name": "Laka Devil Melting Lipstick",
+      "category": "beauty-makeup",
+      "signals": "Amazon US B0HQCLVT25 (In Stock, Sold by Laka Official, 4.2/81 ratings, 4K+ bought/mo, BSR #323 Beauty / #4 Lipstick, #1 New Release in Lipstick); Sephora US P529245 & TikTok Shop US. Launched 2026-09-28 Qoo10 JP / 2026-10-26 general, but parent Laka Devil Lip line (B0FX43MBVX) launched 2025-10-09 (prtimes.jp). Wikipedia: none. Dupe autocomplete: Google 0 product / 10 brand; Amazon 0/0. US Trends: rate-limited (429). Keyword Planner: not checked.",
+      "decision": "REJECT",
+      "reason": "Inherits parent Laka Devil Lip line age (2025-10-09, >6 months), high Google brand dupe count (10), and unverified Trends curve.",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2026-12-25",
+      "name": "NumNum Penguin Baby Teething Toys",
+      "category": "baby-kids",
+      "signals": "Amazon US B0GGV99DYT (In Stock, Sold by NumNum LLC, 4.8/28 ratings, 2K+ bought/mo, BSR #1,252 Baby / #67 Baby Teether Toys, #8 Hot New Releases in Baby; DFA not visible). Wikipedia: none. Dupe autocomplete: Google 0/0, Amazon 0/0. No independent US YouTube/TikTok/Reddit/press acceleration found. US Trends: rate-limited (429). Keyword Planner: not checked.",
+      "decision": "WATCHLIST",
+      "reason": "Clean Wikipedia/dupe checks and strong official-brand Amazon momentum, but fails Two-Source Rule (1 source only), DFA/launch date unconfirmed, and Google Trends rate-limited (429).",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2026-12-25",
+      "name": "Brio Lift & Drift Functional Mushroom Seltzers",
+      "category": "food-drink",
+      "signals": "Launched July 2026; KeHE Dallas expansion announced 2026-12-13 (BevNET). Live on Amazon US. Wikipedia: none. Dupe autocomplete: Google 0/0, Amazon 0/0. US Trends: rate-limited (429). Parent Brio Nutrition originated as a THC beverage brand and launched mushroom range in liquor channels (ABC Fine Wine & Spirits). No organic US consumer acceleration beyond trade PR. Keyword Planner: not checked.",
+      "decision": "REJECT",
+      "reason": "Wholesomeness conflict (THC beverage company origin / liquor-channel launch), no second independent US consumer signal, and Trends rate-limited (429).",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2026-12-25",
+      "name": "Vitamasques Lip Maxi Glaze",
+      "category": "beauty-makeup",
+      "signals": "Amazon US B0HM7RYR5P (In Stock, Sold by VITAMASQUES, 4.8/154 ratings, 5K+ bought/mo, BSR #1,220 Beauty / #55 Lip Balms, #8 Hot New Releases in Beauty). Wikipedia: none. Dupe autocomplete: Google 0 product / 10 brand; Amazon 0/0. Established Target brand. US Trends: rate-limited (429). Keyword Planner: not checked.",
+      "decision": "REJECT",
+      "reason": "High Google brand dupe autocomplete count (10) and established big-box retail distribution at Target.",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2026-12-25",
+      "name": "Momcozy BreezyClear 2-in-1 Electric Nasal Aspirator with Spray",
+      "category": "baby-kids",
+      "signals": "Amazon US B0GT4RKVK1 (In Stock, Sold by Momcozy Direct Store, 4.2/1,938 ratings, 6K+ bought/mo, BSR #468 Baby / #7 Nasal Aspirators, #2 Hot New Releases in Baby, DFA 2026-09-03). Parent BreezyClear Pro (B0FBPF8NB9) launched 2025-09-15 (EIN Presswire). Momcozy expanded into Sam's Club & BJ's Wholesale Club. Wikipedia: none. Dupe autocomplete: Google 1/0, Amazon 0/0. US Trends: rate-limited (429). Keyword Planner: not checked.",
+      "decision": "REJECT",
+      "reason": "Inherits parent BreezyClear line age from September 2025 (>6 months); high rating volume (1,938) and warehouse-club distribution.",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2026-12-25",
+      "name": "Cheerble Wicked Ball AIR",
+      "category": "pet-supplies",
+      "signals": "Amazon US B0HSMNZ1K4 (In Stock, Sold by Cheerble, 3.9/127 ratings, 8K+ bought/mo, BSR #562 Pet Supplies / #6 Dog Toy Balls, #1 Hot New Releases in Pet Supplies, DFA 2026-11-27). Wikipedia: none. Dupe autocomplete: Google 0/0, Amazon 0/0. US Trends: rate-limited (429). Keyword Planner: not checked.",
+      "decision": "REJECT",
+      "reason": "Inherits multi-year Cheerble Wicked Ball product line age (>6 months).",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2026-12-25",
+      "name": "BIODANCE Collagen Peptide Hydrogel Neck Patches",
+      "category": "beauty-makeup",
+      "signals": "Amazon US #3 Hot New Releases in Beauty & Personal Care; launched late 2026 (PR Newswire). Wikipedia: none. Dupe autocomplete: Google 0 product / 10 brand; Amazon 0/0. Mainstream Sephora brand extending older Bio-Collagen Hydrogel line (B0B2RM68G2). US Trends: rate-limited (429). Keyword Planner: not checked.",
+      "decision": "REJECT",
+      "reason": "Mainstream brand with 10 Google brand dupe suggestions and extension of older Bio-Collagen Hydrogel product line (>6 months).",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2026-12-25",
+      "name": "Ember Mug 3",
+      "category": "kitchen-dining",
+      "signals": "Amazon US B0HM9MSSL1 (In Stock, 4.2/355 ratings, 10K+ bought/mo, BSR #108 Kitchen & Dining / #4 Insulated Cups & Mugs, #2 Hot New Releases in Kitchen & Dining). Wikipedia: none specific to Mug 3. Dupe autocomplete: Google 0 product / 10 brand; Amazon 0/0. US Trends: rate-limited (429). Keyword Planner: not checked.",
+      "decision": "REJECT",
+      "reason": "Third-generation update inheriting multi-year Ember Mug line age (>6 months) and high Google brand dupe count (10).",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2026-12-25",
+      "name": "Google Fitbit Edge",
+      "category": "sports-outdoors",
+      "signals": "Amazon US #7 Hot New Releases in Sports & Outdoors; launched Oct 2026. Wikipedia: YES (Fitbit, List of Fitbit products). Dupe autocomplete: Google 0/1, Amazon 0/0. US Trends: rate-limited (429). Keyword Planner: not checked.",
+      "decision": "REJECT",
+      "reason": "Mainstream big-tech product line with English Wikipedia articles (Fitbit, List of Fitbit products).",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2026-12-25",
+      "name": "BowFlex 560 SelectTech Compact Adjustable Dumbbells",
+      "category": "sports-outdoors",
+      "signals": "Launched Dec 2026 (USA Today 2026-12-15). Wikipedia: YES (Bowflex, BowFlex, Inc.). Dupe autocomplete: Google 0 product / 5 brand; Amazon 0/0. US Trends: rate-limited (429). Keyword Planner: not checked.",
+      "decision": "REJECT",
+      "reason": "Mainstream fitness brand with English Wikipedia articles (Bowflex, BowFlex, Inc.) and multi-year SelectTech line.",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2026-12-25",
+      "name": "Amazon Echo Time",
+      "category": "home-decor",
+      "signals": "Amazon US #2 Hot New Releases in Home & Kitchen (4.2/546 ratings); announced Oct 2026 (The Verge). Wikipedia: YES (Amazon Echo, Amazon Alexa). Dupe autocomplete: Google 0 product / 5 brand; Amazon 0/0. US Trends: rate-limited (429). Keyword Planner: not checked.",
+      "decision": "REJECT",
+      "reason": "Mainstream big-tech product line with English Wikipedia articles (Amazon Echo, Amazon Alexa).",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2026-12-25",
+      "name": "Vetreska Cedarwood Scented Tofu Cat Litter",
+      "category": "pet-supplies",
+      "signals": "Listed on PetAdd Launches (~2026-12-18). Wikipedia: none. Dupe autocomplete: Google 0/0, Amazon 0/0. US Trends: rate-limited (429). Keyword Planner: not checked.",
+      "decision": "REJECT",
+      "reason": "New scent variant inheriting existing Vetreska Tofu Cat Litter product line age on Amazon US (B0CNRNVFQ4, B0CNRM7QH5, >6 months).",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2026-12-25",
+      "name": "Blow Tissues Refillable Bamboo Tissue System",
+      "category": "home-decor",
+      "signals": "#3 on Thingtesting Best Brand Launches of 2026 (5.0 stars / 13 reviews). Wikipedia: none. Dupe autocomplete: Google 0/0, Amazon 0/0. Not found on Amazon US (DTC only). US Trends: rate-limited (429). Keyword Planner: not checked.",
+      "decision": "REJECT",
+      "reason": "Not buyable on Amazon US.",
+      "outcome_3m": null,
+      "outcome_6m": null
     }
   ],
   "watchlist": [
@@ -3301,8 +3431,8 @@
       "why_not_pick": "Trends weekly peak on preorder week 2026-09-27 (=100) is above the current value (74/77/81) so the strict 'current = 12m max' gate fails. YouTube uploads are accelerating (17 in last ~4 weeks vs 2 the month before) and it sold out in the US.",
       "recheck": "Promote if Trends sets new 12m max before 2027-01-24 (6-month cutoff)",
       "score_estimate": "~55-65 (gate fails)",
-      "last_rechecked": "2026-12-18",
-      "recheck_note": "2026-12-18: Amazon B0HKJLY83D (https://www.amazon.com/dp/B0HKJLY83D): 4.2 from 96 ratings (was 82), BSR #1,824 in Electronics and #26 in eBook Readers (was #2,508 / #31), 2K+ bought in past month; seller not visible from non-US address. US Trends 'boox picco': 12m max still week of 2026-09-27 = 100; weeks of 11-22 = 92, 11-29 = 71, 12-06 = 72; partial 12-13 = 94. Generic 'e ink reader' peaked 2026-04-05 = 100 (partial 12-13 = 32). The Verge hands-on 2026-12-13 (https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on). Wikipedia 'Onyx Boox' still names Picco. Peak gate and Wikipedia block still fail. Stays on watchlist until 2027-01-24."
+      "last_rechecked": "2026-12-25",
+      "recheck_note": "2026-12-25: Amazon B0HKJLY83D In Stock, Sold by BOOX Global, 4.1 stars from 126 ratings (was 96), 3K+ bought in past month (was 2K+). Wikipedia 'Onyx Boox' still mentions Picco. Google Trends rate-limited (429 via pytrends/httpFetch/webFetch; 302 sorry via curl). Still blocked by Wikipedia (and unverified Trends peak gate). Stays on watchlist until 2027-01-24."
     },
     {
       "name": "Losy Kim PDRN Tinted Lip Ampoule",
@@ -3317,8 +3447,8 @@
       "why_not_pick": "Not buyable on Amazon US right now, and Google Trends is the only accelerating US source. Trigger for the re-acceleration not documented yet. Wikipedia none, dupes 0/0, Olive Young Global Top Orders #7 (2026-11-01).",
       "recheck": "Promote via the sleeper exception if the brand's Amazon US listing is back in stock AND a second US source accelerates, with all mainstream checks still passing, before ~2027-05-01 (6 months from re-acceleration)",
       "keyword_planner": "not checked",
-      "last_rechecked": "2026-12-18",
-      "recheck_note": "2026-12-18: Amazon B0FR9G6H6K (https://www.amazon.com/dp/B0FR9G6H6K) and variant B0FR9K6NLP still Currently unavailable; 4.2 from 51 ratings, BSR #430,718 in Beauty & Personal Care and #904 in Lip Stains. Brand store losykim.us/products.json shows all 7 lip ampoule shades and 3 BB Essence shades unavailable. US Trends 'losy kim': 11-01 = 100, 11-29 = 9, 12-06 = 30, partial 12-13 = 22 (low volume, noisy). Generic 'pdrn lip' and 'lip tint' both peaked 2026-04-12 = 100 (partial 12-13 = 28). Wikipedia none, 0 dupes. Still not buyable and no second US source. Stays on watchlist."
+      "last_rechecked": "2026-12-25",
+      "recheck_note": "2026-12-25: Amazon B0FR9G6H6K still Currently unavailable; 4.0 stars from 52 ratings, BSR #405,989 in Beauty & Personal Care and #853 in Lip Stains (was #430,718 / #904). Brand store losykim.us/products.json still shows 0/7 lip ampoule shades and 0/3 BB Essence shades available. Wikipedia none. Google Trends rate-limited (429). Still not buyable and no second US source. Stays on watchlist."
     },
     {
       "name": "SHURINK HOME ZAP PORE SHOT",
@@ -3334,8 +3464,8 @@
       "why_not_pick": "Korea and Japan demand is documented (Kakao preorders, Qoo10 Japan beauty-device No. 1 as of 2026-09-04), but the Amazon US offer is sold by Skederm Inc. and US Google Trends has no data for the product or the brand. Wikipedia: no product article; Classys company article only.",
       "recheck": "Promote only if SHURINK HOME or CLASSYS itself is the Amazon US seller, a US signal is accelerating, and every mainstream check still passes, before 2027-02-17",
       "keyword_planner": "not checked",
-      "last_rechecked": "2026-12-18",
-      "recheck_note": "2026-12-18: Amazon B0H7JP5SQJ (https://www.amazon.com/dp/B0H7JP5SQJ): byline 'Visit the SHURINK HOME Store', 4.3 from 27 ratings, BSR #152,470 in Beauty & Personal Care (was #260,554) and #315 in Wrinkle & Anti-Aging Devices; seller not visible from non-US address. US Trends 'shurink': peak 2026-05-03 = 100; 11-29 = 8, 12-06 = 22, partial 12-13 = 20. Generic 'home facial device' peaked 2026-04-05 = 100 (partial 12-13 = 7). Wikipedia: Classys company article only. Still no accelerating US signal. Stays on watchlist until 2027-02-17."
+      "last_rechecked": "2026-12-25",
+      "recheck_note": "2026-12-25: Amazon B0H7JP5SQJ In Stock ($199.00), Sold by Skederm Inc. (still not SHURINK HOME/CLASSYS), 4.2 stars from 26 ratings, 50+ bought in past month, BSR #114,210 in Beauty & Personal Care and #243 in Wrinkle & Anti-Aging Devices (was #152,470 / #315). Wikipedia: Classys company article only (does not mention Shurink). Google Trends rate-limited (429). Stays on watchlist until 2027-02-17."
     },
     {
       "name": "POPWTR soda-flavored sparkling water",
@@ -3351,7 +3481,22 @@
       "why_not_pick": "Not buyable on Amazon US yet and no second accelerating US signal beyond launch PR/trade press and early Google Trends ('popwtr' 11-29=16, 12-06=63, partial 12-13=100). Generic 'sparkling water' peaked 2026-04-12=100 (partial 12-13=30) and 'soda alternative' peaked 2026-04-05=100 (partial 12-13=26). Wikipedia none, 0 dupes.",
       "recheck": "Promote if an official Amazon US listing launches, a second independent US source accelerates, and all mainstream checks pass (including generic curve check), before 2027-06-16.",
       "keyword_planner": "not checked",
-      "last_rechecked": "2026-12-18"
+      "last_rechecked": "2026-12-25",
+      "recheck_note": "2026-12-25: Still no Amazon US listing (Amazon search returns 0 POPWTR products). Coverage remains 2026-12-16 launch PR/trade press (PR Newswire, Food Business News, FoodBev Media); NY retail starts Jan 2027. Wikipedia none. Google Trends rate-limited (429). Stays on watchlist until 2027-06-16."
+    },
+    {
+      "name": "NumNum Penguin Baby Teething Toys",
+      "brand": "NumNum LLC",
+      "category": "baby-kids",
+      "status": "WATCHLIST",
+      "asin": "B0GGV99DYT",
+      "amazon_url": "https://www.amazon.com/dp/B0GGV99DYT",
+      "sold_by": "NumNum LLC (checked 2026-12-25)",
+      "first_signal": "2026-12-25 Amazon US #8 Hot New Releases in Baby (https://www.amazon.com/dp/B0GGV99DYT); exact launch date / Date First Available not yet verified",
+      "why_not_pick": "Clean Wikipedia (none) and dupe autocomplete (0/0 Google, 0/0 Amazon) checks with strong Amazon New Releases momentum from official brand NumNum LLC (4.8 stars / 28 ratings, 2K+ bought/month, BSR #1,252 Baby / #67 Baby Teether Toys), but currently only 1 US source accelerating (no independent YouTube/TikTok/Reddit/press buzz found), exact launch date / DFA not confirmed, and US Google Trends 12m curve rate-limited (429).",
+      "recheck": "Promote if launch date / Amazon DFA is confirmed <= 6 months, a second independent US source accelerates, and both product and generic 12m US Google Trends curves pass all mainstream checks.",
+      "last_rechecked": "2026-12-25",
+      "recheck_note": ""
     }
   ]
 }
