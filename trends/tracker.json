@@ -3414,6 +3414,166 @@
       "reason": "Not buyable on Amazon US.",
       "outcome_3m": null,
       "outcome_6m": null
+    },
+    {
+      "date": "2027-01-01",
+      "name": "Murdigma: No Place is Safe",
+      "category": "books-media",
+      "signals": "Amazon US: B0HQN1YSBP, In Stock $16.99, independently published by author Warren Locksley; seller not displayed; 4.9/35 ratings; BSR #253 Books, #2 Travel Games, #4 Word Search Games; #29 Hot New Releases in Books today; DFA: not verified. Launch: 2026-11-03 (Amazon publication date; official murdigma.com/books lists it as the first book). Wikipedia: N; pageviews N/A. Dupe autocomplete (product/brand): Google 0/0; Amazon 0/0. TikTok views: not verified. US Google Trends 12m (product + generic): missing after retries (3 attempts, HTTP 429). Keyword Planner: not checked. Kickstarter pace: not verified. Asia ranking: not verified; Musinsa 급상승 top 100 (2027-01-01): not listed. Sources accelerating: 1 (Amazon Books ranking/New Releases; post-holiday snapshot, pre-BFCM baseline not verified). Book belongs to the wider murder-mystery puzzle format popularized by Murdoku; no major media coverage or big-box drop found in searches, not an exhaustive check.",
+      "decision": "WATCHLIST",
+      "reason": "Recent first book with strong Amazon ranking despite few ratings, but no second independent accelerating US source verified, seller not displayed, and both Trends checks are missing.",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2027-01-01",
+      "name": "SOULOPOP Modern Soda",
+      "category": "food-drink",
+      "signals": "Amazon US: listed in several 12-packs at $29.99, marked 'New on Amazon in past month'; no ratings or bought-in-past-month count shown; ASIN and seller not verified; DFA: not verified. Launch: 2026-12-04 DTC (https://www.bevnet.com/pr/2026/12/05/seattleborn-modern-soda-brand-soulopop-launches-directtoconsumer). Wikipedia: N; pageviews N/A. Dupe autocomplete (product/brand): Google 0/0; Amazon 0/0. TikTok views: not verified. US Google Trends 12m (product + generic): missing after retries (3 attempts, HTTP 429). Keyword Planner: not checked. Kickstarter pace: not verified. Asia ranking: not verified; Musinsa 급상승 top 100 (2027-01-01): not listed. Sources accelerating: 0 verified. Coverage found is launch PR/trade press only.",
+      "decision": "WATCHLIST",
+      "reason": "Watchlist because it is newly listed on Amazon US and no hard rejection rule was verified, but no accelerating US consumer signal was found; seller and Trends are unverified.",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2027-01-01",
+      "name": "TELETIES Spray Hair Brush",
+      "category": "beauty-makeup",
+      "signals": "Amazon US: Spray Hair Brush (Navy) listed; 3.5/2 ratings, 200+ bought in past month; ASIN and seller of this specific brush not verified; DFA: not verified. Launch: introduced on brand blog dated 2026-10-07; available 2026-12-08 per brand Instagram (https://www.teleties.com/blogs/teletimes/fill-spray-style-introducing-teleties-spray-brushes). Wikipedia: N; pageviews N/A. Dupe autocomplete (product/brand): Google 0/4; Amazon 0/0. TikTok views: not verified. US Google Trends 12m (product + generic): missing after retries (3 attempts, HTTP 429). Keyword Planner: not checked. Kickstarter pace: not verified. Asia ranking: not verified; Musinsa 급상승 top 100 (2027-01-01): not listed. Sources accelerating: 0 verified. Target has a TELETIES brand page (https://www.target.com/b/teleties/-/N-vxndu); whether Target sells this spray brush or its own copy was not verified. Tortoise version sold out on brand site today.",
+      "decision": "WATCHLIST",
+      "reason": "Watchlist because it is listed on Amazon US with some sales and no hard rejection rule was verified; rating is weak, seller and Trends are unverified, and Target distribution of this specific brush needs checking.",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2027-01-01",
+      "name": "Pecador cocoa-free candy bars",
+      "category": "food-drink",
+      "signals": "Amazon US: not found; Amazon US search returned only unrelated candies; DFA: not verified. Launch: 2026-12-02 US DTC debut (https://insidefoodanddrink.com/pecador-cocoa-free-confectionery-launch/); Italian brand. Wikipedia: N; pageviews N/A. Dupe autocomplete (product/brand): Google 0/0; Amazon 0/0. TikTok views: not verified. US Google Trends 12m (product + generic): missing after retries (3 attempts, HTTP 429). Keyword Planner: not checked. Kickstarter pace: not verified. Asia ranking: not verified; Musinsa 급상승 top 100 (2027-01-01): not listed. Sources accelerating: 0 verified.",
+      "decision": "REJECT",
+      "reason": "Not buyable on Amazon US; US launch is DTC only.",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2027-01-01",
+      "name": "FERMATA Ritual MIST 01 self-heating eye mask",
+      "category": "health-wellness",
+      "signals": "Amazon US: not found; Amazon US search returned unrelated products; DFA: not verified. Launch: brand collection covered 2026-11-03 (https://packagingoftheworld.com/2026/11/fermata-ritual-the-world-shall-wait.html); exact launch date not verified. Wikipedia: N; pageviews N/A. Dupe autocomplete (product/brand): Google 0/0; Amazon 0/0. TikTok views: not verified. US Google Trends 12m (product + generic): missing after retries (3 attempts, HTTP 429). Keyword Planner: not checked. Kickstarter pace: not verified. Asia ranking: not verified; Musinsa 급상승 top 100 (2027-01-01): not listed. Sources accelerating: 0 verified.",
+      "decision": "REJECT",
+      "reason": "Not found on Amazon US and no accelerating US source verified.",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2027-01-01",
+      "name": "LeMouton Easy Black merino sneakers",
+      "category": "fashion-apparel",
+      "signals": "Amazon US: not found; Amazon US search for 'LeMouton Easy' returned unrelated books; DFA: not verified. Launch: exact date of this model not verified; LeMouton describes about 10 years as a shoe brand (https://lemouton.co.kr/). Wikipedia: N; pageviews N/A. Dupe autocomplete (product/brand): Google 0/0; Amazon 0/0. TikTok views: not verified. US Google Trends 12m (product + generic): missing after retries (3 attempts, HTTP 429). Keyword Planner: not checked. Kickstarter pace: not verified. Asia ranking: not verified; Musinsa 급상승 #23 (2027-01-01), 20 viewers; buyer count not displayed. Sources accelerating: 0 verified.",
+      "decision": "REJECT",
+      "reason": "No Amazon US listing or accelerating US signal found; Asian ranking is a lead source only.",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2027-01-01",
+      "name": "Ruffwear Polar Trex Winter Boots",
+      "category": "pet-supplies",
+      "signals": "Amazon US: not verified today; DFA: not verified. Launch: PETADD listed a December 2026 release (~11 days before 2027-01-01); redesigned existing Polar Trex, reviewed by CNN 2024-03-04 (https://www.cnn.com/cnn-underscored/reviews/ruffwear-polar-trex-winter-dog-boots). Wikipedia: N; pageviews N/A. Dupe autocomplete (product/brand): Google 0/5; Amazon 0/0. TikTok views: not verified. US Google Trends 12m (product + generic): missing after retries (3 attempts, HTTP 429). Keyword Planner: not checked. Kickstarter pace: not verified. Asia ranking: not verified; Musinsa 급상승 top 100 (2027-01-01): not listed. Sources accelerating: 0 verified.",
+      "decision": "REJECT",
+      "reason": "Redesign of an existing product line first sold no later than March 2024 (>6 months); PETADD's December listing does not reset its age.",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2027-01-01",
+      "name": "Staey Tova 2-in-1 Car Seat",
+      "category": "pet-supplies",
+      "signals": "Amazon US: Amazon US search for 'Staey Tova' returned no results; DFA: not verified. Launch: PETADD new product ~2026-12-19 (https://www.petadd.com/launches). Wikipedia: N; pageviews N/A. Dupe autocomplete (product/brand): Google 0/0 (Google returned only unrelated 'stanley dupe' corrections, not counted); Amazon 0/0. TikTok views: not verified. US Google Trends 12m (product + generic): missing after retries (3 attempts, HTTP 429). Keyword Planner: not checked. Kickstarter pace: not verified. Asia ranking: not verified; Musinsa 급상승 top 100 (2027-01-01): not listed. Sources accelerating: 0 verified.",
+      "decision": "REJECT",
+      "reason": "Not buyable on Amazon US; European launch without verified US acceleration.",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2027-01-01",
+      "name": "Hixiaohe Wide Leg Taffeta Pants",
+      "category": "fashion-apparel",
+      "signals": "Amazon US: #1 Hot New Releases in Clothing, Shoes & Jewelry today, 4.7/22 ratings, $45.99; exact ASIN and seller not verified; DFA: not verified. Launch: not verified. Wikipedia: N; pageviews N/A. Dupe autocomplete (product/brand): Google 0/0; Amazon 0/0. TikTok views: not verified. US Google Trends 12m (product + generic): missing after retries (3 attempts, HTTP 429). Keyword Planner: not checked. Kickstarter pace: not verified. Asia ranking: not verified; Musinsa 급상승 top 100 (2027-01-01): not listed. Sources accelerating: 0 verified. Travel + Leisure (2026-12-23) describes it as an Amazon alternative to viral Reformation pants (https://www.travelandleisure.com/taffeta-pants-trend-writers-picks-winter-2026-12407718).",
+      "decision": "REJECT",
+      "reason": "Low-priced copy of an already viral taffeta-pants trend; web search shows several similar taffeta listings from other sellers, and no original distinctive brand signal was verified.",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2027-01-01",
+      "name": "biqikav Mallard Duck Dog Toy Self-Moving Plush",
+      "category": "pet-supplies",
+      "signals": "Amazon US: B0HXFHH8MT, brand biqikav, #2 Hot New Releases in Pet Supplies today, #1 New Release in Plush Toys for Dogs, $23.98; seller not verified; DFA: not verified. Launch: not verified. Wikipedia: N; pageviews N/A. Dupe autocomplete (product/brand): Google 0/0; Amazon 0/0. TikTok views: not verified. US Google Trends 12m (product + generic): missing after retries (3 attempts, HTTP 429). Keyword Planner: not checked. Kickstarter pace: not verified. Asia ranking: not verified; Musinsa 급상승 top 100 (2027-01-01): not listed. Sources accelerating: 0 verified. Multiple near-identical mallard toys from other brands, including a 'Generic' listing (B0HWRF8DLQ); #21 in the same Pet Supplies list is another Mad Mallard toy.",
+      "decision": "REJECT",
+      "reason": "Generic multi-seller commodity with copies already widespread; not a distinctive brand-led early trend.",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2027-01-01",
+      "name": "Hettas Cambie",
+      "category": "sports-outdoors",
+      "signals": "Amazon US: not found on Amazon US; Amazon search and web search showed no Hettas listing; brand review says available on hettas.com; DFA: not verified. Launch: launched by 2026-09-17 (https://runningmagazine.ca/sections/gear/hettas-adds-a-softer-shoe-to-its-women-first-lineup/); new model distinct from earlier Alma line. Wikipedia: N; pageviews N/A. Dupe autocomplete (product/brand): Google 0/0; Amazon 0/0. TikTok views: not verified. US Google Trends 12m (product + generic): missing after retries (3 attempts, HTTP 429). Keyword Planner: not checked. Kickstarter pace: not verified. Asia ranking: not verified; Musinsa 급상승 top 100 (2027-01-01): not listed. Sources accelerating: 0 verified. Featured by Outside 2026-12-26.",
+      "decision": "REJECT",
+      "reason": "No Amazon US listing found; sold through the brand's own store.",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2027-01-01",
+      "name": "The Examined Year by Jennette McCurdy",
+      "category": "books-media",
+      "signals": "Amazon US: 0063582589; #25 Hot New Releases in Books today, 4.5/33 ratings; seller not verified; DFA: not verified. Launch: 2026-12-08, William Morrow (https://www.bookishelf.com/the-examined-year-by-jennette-mccurdy/). Wikipedia: N; pageviews N/A. Dupe autocomplete (product/brand): Google 0/0; Amazon 0/0. TikTok views: not verified. US Google Trends 12m (product + generic): missing after retries (3 attempts, HTTP 429). Keyword Planner: not checked. Kickstarter pace: not verified. Asia ranking: not verified; Musinsa 급상승 top 100 (2027-01-01): not listed. Sources accelerating: 1 (Amazon Books New Releases; New Year journal demand). Publishers Weekly covered the author on 2026-12-22; national bestseller status of this specific book at launch not verified.",
+      "decision": "WATCHLIST",
+      "reason": "Watchlist because no hard rejection rule was verified, but the only observed signal is Amazon Books New Releases during New Year journaling season; second US source and Trends are missing.",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2027-01-01",
+      "name": "CUSHIONAIRE Cicely Mary Jane Ballet Flats",
+      "category": "fashion-apparel",
+      "signals": "Amazon US: #29 Hot New Releases in Clothing, Shoes & Jewelry today; ASIN and seller not verified; DFA: not verified. Launch: not verified; official brand page https://www.cushionaire.com/products/cicely-mary-jane-flats. Wikipedia: N; pageviews N/A. Dupe autocomplete (product/brand): Google 0/7; Amazon 0/0. TikTok views: not verified. US Google Trends 12m (product + generic): missing after retries (3 attempts, HTTP 429). Keyword Planner: not checked. Kickstarter pace: not verified. Asia ranking: not verified; Musinsa 급상승 top 100 (2027-01-01): not listed. Sources accelerating: 0 verified. Brand dupe suggestions compare CUSHIONAIRE itself to UGG and Birkenstock.",
+      "decision": "REJECT",
+      "reason": "Seven Google brand-dupe autocomplete suggestions; launch date and second accelerating source not verified.",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2027-01-01",
+      "name": "HONKYO Winter Nap Mouse Hoodie",
+      "category": "fashion-apparel",
+      "signals": "Amazon US: not found; Amazon US search returned no HONKYO product; DFA: not verified. Launch: not verified. Wikipedia: N; pageviews N/A. Dupe autocomplete (product/brand): Google 0/0; Amazon 0/0. TikTok views: not verified. US Google Trends 12m (product + generic): missing after retries (3 attempts, HTTP 429). Keyword Planner: not checked. Kickstarter pace: not verified. Asia ranking: not verified; Musinsa 급상승 #92 (2027-01-01), 10 viewers; buyer count not displayed. Sources accelerating: 0 verified.",
+      "decision": "REJECT",
+      "reason": "No Amazon US listing found; Korea-only signal from MUSINSA.",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2027-01-01",
+      "name": "Wilfa Performance EVO home coffee brewer",
+      "category": "kitchen-dining",
+      "signals": "Amazon US: exact EVO listing not verified; Amazon US search showed Wilfa Performance Coffee Maker (4.0/28) and Wilfa Uniform Grinder (4.4/5, 300+ bought in past month); DFA: not verified. Launch: US launch 2026-10-15 via Williams Sonoma and specialty retailers; brand established in Norway for over 75 years (https://www.prnewswire.com/news-releases/the-nordic-gold-standard-arrives-in-america-wilfa-launches-premium-scandinavian-kitchen-appliances-at-williams-sonoma--independently-owned-specialty-retailers-nationwide-302913196.html). Wikipedia: N for exact product query; pageviews N/A. Dupe autocomplete (product/brand): Google 0/0; Amazon 0/0. TikTok views: not verified. US Google Trends 12m (product + generic): missing after retries (3 attempts, HTTP 429). Keyword Planner: not checked. Kickstarter pace: not verified. Asia ranking: not verified; Musinsa 급상승 top 100 (2027-01-01): not listed. Sources accelerating: 0 verified.",
+      "decision": "REJECT",
+      "reason": "US distribution launch of an established brand through specialty retail; new-to-US does not establish a new product line, and no two accelerating US consumer sources were verified.",
+      "outcome_3m": null,
+      "outcome_6m": null
+    },
+    {
+      "date": "2027-01-01",
+      "name": "SLBS MY æNERGY Plush Keyring",
+      "category": "fashion-apparel",
+      "signals": "Amazon US: no official Amazon US listing found by web search; announced as a MUSINSA preorder; DFA: not verified. Launch: preorder announced around 2026-12-28; aespa x Marvel merchandise (https://x.com/CineFocu/status/2137380777708957772). Wikipedia: N; pageviews N/A. Dupe autocomplete (product/brand): Google 0/0; Amazon 0/0. TikTok views: not verified. US Google Trends 12m (product + generic): missing after retries (3 attempts, HTTP 429). Keyword Planner: not checked. Kickstarter pace: not verified. Asia ranking: not verified; Musinsa 급상승 #8 (2027-01-01), 329 viewers, 60 buying, 5.8천개 (about 5,800) displayed as sold. Sources accelerating: 0 verified.",
+      "decision": "REJECT",
+      "reason": "No US signal or Amazon US brand listing found; limited collaboration merchandise preorder on MUSINSA.",
+      "outcome_3m": null,
+      "outcome_6m": null
     }
   ],
   "watchlist": [
@@ -3431,8 +3591,9 @@
       "why_not_pick": "Trends weekly peak on preorder week 2026-09-27 (=100) is above the current value (74/77/81) so the strict 'current = 12m max' gate fails. YouTube uploads are accelerating (17 in last ~4 weeks vs 2 the month before) and it sold out in the US.",
       "recheck": "Promote if Trends sets new 12m max before 2027-01-24 (6-month cutoff)",
       "score_estimate": "~55-65 (gate fails)",
-      "last_rechecked": "2026-12-25",
-      "recheck_note": "2026-12-25: Amazon B0HKJLY83D In Stock, Sold by BOOX Global, 4.1 stars from 126 ratings (was 96), 3K+ bought in past month (was 2K+). Wikipedia 'Onyx Boox' still mentions Picco. Google Trends rate-limited (429 via pytrends/httpFetch/webFetch; 302 sorry via curl). Still blocked by Wikipedia (and unverified Trends peak gate). Stays on watchlist until 2027-01-24."
+      "last_rechecked": "2027-01-01",
+      "recheck_note": "2027-01-01: Amazon B0HKJLY83D In Stock ($109.99), Sold by BOOX Global; 4.2 stars from 156 ratings (was 126), 3K+ bought in past month; BSR #1,860 Electronics / #19 eBook Readers. Amazon DFA not displayed. Wikipedia 'Onyx Boox' still describes Picco (pageviews 2026-12-04 to 2026-12-31: 2,575). Dupe autocomplete Google 0 product/3 brand, Amazon 0/0. Product and generic Google Trends missing after retries (429). Stays blocked by Wikipedia; retained on watchlist only until the existing 2027-01-24 cutoff rather than promoted.",
+      "trends_missing": true
     },
     {
       "name": "Losy Kim PDRN Tinted Lip Ampoule",
@@ -3447,8 +3608,9 @@
       "why_not_pick": "Not buyable on Amazon US right now, and Google Trends is the only accelerating US source. Trigger for the re-acceleration not documented yet. Wikipedia none, dupes 0/0, Olive Young Global Top Orders #7 (2026-11-01).",
       "recheck": "Promote via the sleeper exception if the brand's Amazon US listing is back in stock AND a second US source accelerates, with all mainstream checks still passing, before ~2027-05-01 (6 months from re-acceleration)",
       "keyword_planner": "not checked",
-      "last_rechecked": "2026-12-25",
-      "recheck_note": "2026-12-25: Amazon B0FR9G6H6K still Currently unavailable; 4.0 stars from 52 ratings, BSR #405,989 in Beauty & Personal Care and #853 in Lip Stains (was #430,718 / #904). Brand store losykim.us/products.json still shows 0/7 lip ampoule shades and 0/3 BB Essence shades available. Wikipedia none. Google Trends rate-limited (429). Still not buyable and no second US source. Stays on watchlist."
+      "last_rechecked": "2027-01-01",
+      "recheck_note": "2027-01-01: Amazon B0FR9G6H6K still Currently unavailable; 4.0 stars from 52 ratings (unchanged), BSR #406,781 Beauty & Personal Care / #893 Lip Stains (was #405,989 / #853). Amazon DFA not displayed. Brand store losykim.us: 0/7 lip ampoule shades and 0/3 BB Essence shades available. Wikipedia none; dupe autocomplete 0/0 Google and Amazon. Product and generic Google Trends missing after retries (429). Still not buyable, no second US source, and the original line dates to 2025. Retained under its existing watchlist recheck window (~2027-05-01); not promoted.",
+      "trends_missing": true
     },
     {
       "name": "SHURINK HOME ZAP PORE SHOT",
@@ -3464,8 +3626,9 @@
       "why_not_pick": "Korea and Japan demand is documented (Kakao preorders, Qoo10 Japan beauty-device No. 1 as of 2026-09-04), but the Amazon US offer is sold by Skederm Inc. and US Google Trends has no data for the product or the brand. Wikipedia: no product article; Classys company article only.",
       "recheck": "Promote only if SHURINK HOME or CLASSYS itself is the Amazon US seller, a US signal is accelerating, and every mainstream check still passes, before 2027-02-17",
       "keyword_planner": "not checked",
-      "last_rechecked": "2026-12-25",
-      "recheck_note": "2026-12-25: Amazon B0H7JP5SQJ In Stock ($199.00), Sold by Skederm Inc. (still not SHURINK HOME/CLASSYS), 4.2 stars from 26 ratings, 50+ bought in past month, BSR #114,210 in Beauty & Personal Care and #243 in Wrinkle & Anti-Aging Devices (was #152,470 / #315). Wikipedia: Classys company article only (does not mention Shurink). Google Trends rate-limited (429). Stays on watchlist until 2027-02-17."
+      "last_rechecked": "2027-01-01",
+      "recheck_note": "2027-01-01: Amazon B0H7JP5SQJ In Stock ($194.03), Sold by Skederm Inc. (still not SHURINK HOME/CLASSYS); 4.2 stars from 26 ratings (unchanged), 50+ bought in past month; BSR #95,049 Beauty & Personal Care (was #114,210). Amazon DFA not displayed. Wikipedia: Classys company article only, which does not mention Shurink (138 pageviews 2026-12-04 to 2026-12-31). Dupe autocomplete 0/0 Google and Amazon. Product and generic Google Trends missing after retries (429). Not promoted; stays on watchlist until 2027-02-17.",
+      "trends_missing": true
     },
     {
       "name": "POPWTR soda-flavored sparkling water",
@@ -3481,8 +3644,9 @@
       "why_not_pick": "Not buyable on Amazon US yet and no second accelerating US signal beyond launch PR/trade press and early Google Trends ('popwtr' 11-29=16, 12-06=63, partial 12-13=100). Generic 'sparkling water' peaked 2026-04-12=100 (partial 12-13=30) and 'soda alternative' peaked 2026-04-05=100 (partial 12-13=26). Wikipedia none, 0 dupes.",
       "recheck": "Promote if an official Amazon US listing launches, a second independent US source accelerates, and all mainstream checks pass (including generic curve check), before 2027-06-16.",
       "keyword_planner": "not checked",
-      "last_rechecked": "2026-12-25",
-      "recheck_note": "2026-12-25: Still no Amazon US listing (Amazon search returns 0 POPWTR products). Coverage remains 2026-12-16 launch PR/trade press (PR Newswire, Food Business News, FoodBev Media); NY retail starts Jan 2027. Wikipedia none. Google Trends rate-limited (429). Stays on watchlist until 2027-06-16."
+      "last_rechecked": "2027-01-01",
+      "recheck_note": "2027-01-01: Still no Amazon US listing (Amazon search for POPWTR returned only unrelated products). No new coverage beyond the December 2026 launch found. Wikipedia none; dupe autocomplete 0/0 Google and Amazon. Product and generic Google Trends missing after retries (429). Not promoted; stays on watchlist until 2027-06-16.",
+      "trends_missing": true
     },
     {
       "name": "NumNum Penguin Baby Teething Toys",
@@ -3495,8 +3659,74 @@
       "first_signal": "2026-12-25 Amazon US #8 Hot New Releases in Baby (https://www.amazon.com/dp/B0GGV99DYT); exact launch date / Date First Available not yet verified",
       "why_not_pick": "Clean Wikipedia (none) and dupe autocomplete (0/0 Google, 0/0 Amazon) checks with strong Amazon New Releases momentum from official brand NumNum LLC (4.8 stars / 28 ratings, 2K+ bought/month, BSR #1,252 Baby / #67 Baby Teether Toys), but currently only 1 US source accelerating (no independent YouTube/TikTok/Reddit/press buzz found), exact launch date / DFA not confirmed, and US Google Trends 12m curve rate-limited (429).",
       "recheck": "Promote if launch date / Amazon DFA is confirmed <= 6 months, a second independent US source accelerates, and both product and generic 12m US Google Trends curves pass all mainstream checks.",
-      "last_rechecked": "2026-12-25",
-      "recheck_note": ""
+      "last_rechecked": "2027-01-01",
+      "recheck_note": "2027-01-01: Amazon B0GGV99DYT In Stock ($9.99, 33% off), Sold by NumNum LLC; 4.6 stars from 37 ratings (was 4.8/28), 2K+ bought in past month. BSR worsened to #3,086 Baby / #94 Baby Teether Toys (was #1,252 / #67); Amazon Baby Hot New Releases fell to #20 (was #8). Official numnumbaby.us product was published 2026-12-10 (https://numnumbaby.us/products/numnum-penguin-baby-teething-toys-easy-grip-sensory-silicone-teether-2m); Amazon was already showing a discount on 2026-12-10. Exact Amazon DFA still not displayed. Wikipedia none; dupe autocomplete 0/0 Google and Amazon. Product and generic Google Trends missing after retries (429). Post-holiday decline; no second independent US source found. Stays on watchlist; proposed cutoff 2027-06-10 (6 months from 2026-12-10).",
+      "trends_missing": true
+    },
+    {
+      "name": "Murdigma: No Place is Safe",
+      "brand": "Murdigma (Warren Locksley)",
+      "category": "books-media",
+      "status": "WATCHLIST",
+      "asin": "B0HQN1YSBP",
+      "amazon_url": "https://www.amazon.com/dp/B0HQN1YSBP",
+      "sold_by": "not verified; independently published, In Stock on Amazon US (checked 2027-01-01)",
+      "first_signal": "2026-11-03 publication (https://www.amazon.com/dp/B0HQN1YSBP)",
+      "added": "2027-01-01",
+      "age_months": 1.9,
+      "why_not_pick": "Recent first book with strong Amazon ranking despite few ratings, but no second independent accelerating US source verified, seller not displayed, and both Trends checks are missing. Amazon #253 Books and #29 Books New Releases, 4.9 stars from 35 ratings. Wikipedia none; dupe autocomplete 0/0 Google and Amazon.",
+      "recheck": "Promote if the official book remains buyable on Amazon US, a second independent US source accelerates against a pre-holiday baseline, and both product and generic 12m US Google Trends curves pass all mainstream checks, before 2027-05-03.",
+      "last_rechecked": "2027-01-01",
+      "recheck_note": "",
+      "trends_missing": true
+    },
+    {
+      "name": "SOULOPOP Modern Soda",
+      "brand": "SOULOPOP",
+      "category": "food-drink",
+      "status": "WATCHLIST",
+      "asin": null,
+      "amazon_url": null,
+      "sold_by": "not verified; listed on Amazon US (checked 2027-01-01)",
+      "first_signal": "2026-12-04 DTC (https://www.bevnet.com/pr/2026/12/05/seattleborn-modern-soda-brand-soulopop-launches-directtoconsumer)",
+      "added": "2027-01-01",
+      "why_not_pick": "Watchlist because it is newly listed on Amazon US and no hard rejection rule was verified, but no accelerating US consumer signal was found; seller and Trends are unverified.",
+      "recheck": "Promote only if the official ASIN is identified, the Amazon US seller is verified, two independent US sources are accelerating, and both product and generic 12m US Google Trends curves pass all mainstream checks, before 2027-06-04.",
+      "last_rechecked": "2027-01-01",
+      "recheck_note": "",
+      "trends_missing": true
+    },
+    {
+      "name": "TELETIES Spray Hair Brush",
+      "brand": "TELETIES",
+      "category": "beauty-makeup",
+      "status": "WATCHLIST",
+      "asin": null,
+      "amazon_url": null,
+      "sold_by": "not verified; listed on Amazon US (checked 2027-01-01)",
+      "first_signal": "2026-10-07 brand introduction (https://www.teleties.com/blogs/teletimes/fill-spray-style-introducing-teleties-spray-brushes); available 2026-12-08",
+      "added": "2027-01-01",
+      "why_not_pick": "Watchlist because it is listed on Amazon US with some sales and no hard rejection rule was verified; rating is weak, seller and Trends are unverified, and Target distribution of this specific brush needs checking.",
+      "recheck": "Promote only if the official ASIN is identified, the Amazon US seller is verified, two independent US sources are accelerating, and both product and generic 12m US Google Trends curves pass all mainstream checks, before 2027-04-07.",
+      "last_rechecked": "2027-01-01",
+      "recheck_note": "",
+      "trends_missing": true
+    },
+    {
+      "name": "The Examined Year by Jennette McCurdy",
+      "brand": "Jennette McCurdy (William Morrow)",
+      "category": "books-media",
+      "status": "WATCHLIST",
+      "asin": "0063582589",
+      "amazon_url": "https://www.amazon.com/dp/0063582589?tag=earlytrends-20",
+      "sold_by": "not verified; listed on Amazon US (checked 2027-01-01)",
+      "first_signal": "2026-12-08 publication (https://www.bookishelf.com/the-examined-year-by-jennette-mccurdy/)",
+      "added": "2027-01-01",
+      "why_not_pick": "Watchlist because no hard rejection rule was verified, but the only observed signal is Amazon Books New Releases during New Year journaling season; second US source and Trends are missing.",
+      "recheck": "Promote only if the Amazon US seller is verified, two independent US sources are accelerating, and both product and generic 12m US Google Trends curves pass all mainstream checks, before 2027-06-08.",
+      "last_rechecked": "2027-01-01",
+      "recheck_note": "",
+      "trends_missing": true
     }
   ]
 }
